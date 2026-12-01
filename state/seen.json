@@ -1791,9 +1791,257 @@
       "evidence": "paper_metadata",
       "source": "arXiv Robotics Agents",
       "first_seen": "2026-11-27"
+    },
+    "https://openai.com/business/customer-stories/netomi-2026": {
+      "url": "https://openai.com/business/customer-stories/netomi-2026",
+      "title": "Netomi unlocks the agentic web for the enterprise",
+      "published": "2026-11-30T08:00:00+00:00",
+      "evidence": "official_feed",
+      "source": "OpenAI",
+      "first_seen": "2026-12-01"
+    },
+    "http://arxiv.org/abs/2611.39251v1": {
+      "url": "http://arxiv.org/abs/2611.39251v1",
+      "title": "STRING: A Schema-Thinking Robot Agent That Learns from Embodied Experience in a Multiphysics World",
+      "published": "2026-11-29T02:30:38+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-01"
+    },
+    "http://arxiv.org/abs/2611.39249v1": {
+      "url": "http://arxiv.org/abs/2611.39249v1",
+      "title": "Unlocking Hidden Skills of Generalist Robot Policies by Steering Them in the Right Direction",
+      "published": "2026-11-29T02:26:49+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-01"
+    },
+    "http://arxiv.org/abs/2611.39236v1": {
+      "url": "http://arxiv.org/abs/2611.39236v1",
+      "title": "Sequential Path Planning with a Multi-Vehicle Team Through Uncertain Risk Regions",
+      "published": "2026-11-29T02:03:24+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-01"
+    },
+    "http://arxiv.org/abs/2611.39220v1": {
+      "url": "http://arxiv.org/abs/2611.39220v1",
+      "title": "Textual Scene Mapper: Continual Scene Change Identification Under Image Disposal",
+      "published": "2026-11-29T01:42:08+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-01"
+    },
+    "http://arxiv.org/abs/2611.39194v1": {
+      "url": "http://arxiv.org/abs/2611.39194v1",
+      "title": "ATLAS: Agentic Harness for Whole-Body Intelligence from Human Video",
+      "published": "2026-11-29T00:55:22+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-01"
+    },
+    "http://arxiv.org/abs/2611.39179v1": {
+      "url": "http://arxiv.org/abs/2611.39179v1",
+      "title": "RoboRAM: Random-Access Memory for Robots under Task-Progress Shifts",
+      "published": "2026-11-29T00:26:42+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-01"
+    },
+    "http://arxiv.org/abs/2611.39178v1": {
+      "url": "http://arxiv.org/abs/2611.39178v1",
+      "title": "ESSbots, a Social Network that Jumps out of the Screen: Could Embodied Social Swarms Foster Empathy and Connection in Remote Teen Groups?",
+      "published": "2026-11-29T00:25:26+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-01"
+    },
+    "http://arxiv.org/abs/2611.39127v1": {
+      "url": "http://arxiv.org/abs/2611.39127v1",
+      "title": "Grounded Deliberations Help Multi-Robot Teams Collaborate on High-Stakes Tasks",
+      "published": "2026-11-28T22:23:02+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-01"
+    },
+    "http://arxiv.org/abs/2611.39103v1": {
+      "url": "http://arxiv.org/abs/2611.39103v1",
+      "title": "ReCoNav: On-Demand Compensation for Quantized Vision-and-Language Navigation",
+      "published": "2026-11-28T21:14:30+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-01"
+    },
+    "http://arxiv.org/abs/2611.38948v1": {
+      "url": "http://arxiv.org/abs/2611.38948v1",
+      "title": "TWS-V: Traceable Visual Evidence for Decision-Time Validation",
+      "published": "2026-11-28T16:14:02+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-01"
+    },
+    "http://arxiv.org/abs/2611.38940v1": {
+      "url": "http://arxiv.org/abs/2611.38940v1",
+      "title": "MaRSNav: Context-Aware Spatial Memory Retrieval and Revisable Task State for Continuous Vision-and-Language Navigation",
+      "published": "2026-11-28T16:09:09+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-01"
+    },
+    "http://arxiv.org/abs/2611.38930v1": {
+      "url": "http://arxiv.org/abs/2611.38930v1",
+      "title": "BioAgent-World: Interactive Digital Twins for Scalable Robot Skill Learning",
+      "published": "2026-11-28T15:56:16+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-01"
+    },
+    "http://arxiv.org/abs/2611.38866v1": {
+      "url": "http://arxiv.org/abs/2611.38866v1",
+      "title": "Small Vision-Language Models Are Fast Self-Checking Pointing Decision Models",
+      "published": "2026-11-28T14:35:34+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-01"
+    },
+    "http://arxiv.org/abs/2611.38857v1": {
+      "url": "http://arxiv.org/abs/2611.38857v1",
+      "title": "BeliefNav: Deferred-Commitment Beliefs with a Structured Decision Model for Recoverable Vision-and-Language Navigation",
+      "published": "2026-11-28T14:25:53+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-01"
+    },
+    "http://arxiv.org/abs/2611.38817v1": {
+      "url": "http://arxiv.org/abs/2611.38817v1",
+      "title": "Subterra: An Open-Source Validated Benchmark for GNSS-Denied Tunnel Navigation",
+      "published": "2026-11-28T13:28:08+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-01"
+    },
+    "http://arxiv.org/abs/2611.38808v1": {
+      "url": "http://arxiv.org/abs/2611.38808v1",
+      "title": "Do Vision-Language-Action Foundation Models Generalize to Mobile Robot Navigation?",
+      "published": "2026-11-28T13:14:39+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-01"
+    },
+    "http://arxiv.org/abs/2611.38804v1": {
+      "url": "http://arxiv.org/abs/2611.38804v1",
+      "title": "ProgressFlip: Learning Frame-Level Relative Progress for Long-Horizon Tasks from Human Interventions",
+      "published": "2026-11-28T13:02:34+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-01"
+    },
+    "http://arxiv.org/abs/2611.38780v1": {
+      "url": "http://arxiv.org/abs/2611.38780v1",
+      "title": "LeMémoire: Memory-Conditioned JEPA World Models for Planning in Changing Worlds",
+      "published": "2026-11-28T12:28:40+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-01"
+    },
+    "http://arxiv.org/abs/2611.38760v1": {
+      "url": "http://arxiv.org/abs/2611.38760v1",
+      "title": "Beyond Sum-of-Costs: Plan-Space Sampling for Execution-Time Optimization in MAPF",
+      "published": "2026-11-28T11:45:44+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-01"
+    },
+    "http://arxiv.org/abs/2611.38725v1": {
+      "url": "http://arxiv.org/abs/2611.38725v1",
+      "title": "Compatibility-Conditioned Policy Preservation for Continual Vision-Language-Action Learning",
+      "published": "2026-11-28T10:31:15+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-01"
+    },
+    "http://arxiv.org/abs/2611.38702v1": {
+      "url": "http://arxiv.org/abs/2611.38702v1",
+      "title": "Robo3D-VLM: Grounding Embodied Reasoning in 3D for Robotic Manipulation",
+      "published": "2026-11-28T09:58:51+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-01"
+    },
+    "http://arxiv.org/abs/2611.38696v1": {
+      "url": "http://arxiv.org/abs/2611.38696v1",
+      "title": "PAWN: Progress-Aware World Action Models for UAV Vision-and-Language Navigation",
+      "published": "2026-11-28T09:46:30+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-01"
+    },
+    "http://arxiv.org/abs/2611.38676v1": {
+      "url": "http://arxiv.org/abs/2611.38676v1",
+      "title": "Success Rates Are Not Model Properties: Controlled Diagnostics for VLA Evaluation",
+      "published": "2026-11-28T09:19:05+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-01"
+    },
+    "http://arxiv.org/abs/2611.38632v1": {
+      "url": "http://arxiv.org/abs/2611.38632v1",
+      "title": "Code as Tactile Supervisor: Grounding Robot Agents with Demonstration Priors and Tactile Supervision",
+      "published": "2026-11-28T08:18:29+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-01"
+    },
+    "http://arxiv.org/abs/2611.38619v1": {
+      "url": "http://arxiv.org/abs/2611.38619v1",
+      "title": "InterScenes: A Multimodal Interaction-Evolution Dataset for VLA Evaluation and Safety Validation in Automated Driving",
+      "published": "2026-11-28T07:55:48+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-01"
+    },
+    "http://arxiv.org/abs/2611.38523v1": {
+      "url": "http://arxiv.org/abs/2611.38523v1",
+      "title": "MobileCopilot: A Domain-Specific Language Framework for Agentic Mobile Robot Design",
+      "published": "2026-11-28T04:49:33+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-01"
+    },
+    "http://arxiv.org/abs/2611.38435v1": {
+      "url": "http://arxiv.org/abs/2611.38435v1",
+      "title": "ReflexMem: Fast, Verified Memory for Agentic Vision-Language-Action Policies",
+      "published": "2026-11-28T02:10:42+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-01"
+    },
+    "http://arxiv.org/abs/2611.38430v1": {
+      "url": "http://arxiv.org/abs/2611.38430v1",
+      "title": "SafeCasa: A Benchmark Dataset for Physical Safety in Household Robotic Manipulation",
+      "published": "2026-11-28T02:04:39+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-01"
+    },
+    "http://arxiv.org/abs/2611.38427v1": {
+      "url": "http://arxiv.org/abs/2611.38427v1",
+      "title": "Temporally Abstract Bisimulation in Learned World Models",
+      "published": "2026-11-28T01:59:34+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-01"
+    },
+    "http://arxiv.org/abs/2611.38400v1": {
+      "url": "http://arxiv.org/abs/2611.38400v1",
+      "title": "Patronus: A Hybrid-Modular Neuro-Symbolic Architecture for Agentic Driving in Long-Tail Scenarios",
+      "published": "2026-11-28T00:52:10+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-01"
     }
   },
   "initialized": true,
   "baseline_day": "2026-11-18",
-  "last_run": "2026-11-30T05:17:03.947708+08:00"
+  "last_run": "2026-12-01T11:49:17.567460+08:00"
 }
