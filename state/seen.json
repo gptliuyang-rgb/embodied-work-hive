@@ -2279,9 +2279,257 @@
       "evidence": "paper_metadata",
       "source": "arXiv Robotics Agents",
       "first_seen": "2026-12-03"
+    },
+    "https://www.sunday.ai/blog/beta": {
+      "url": "https://www.sunday.ai/blog/beta",
+      "title": "Bringing Intelligence Home Product December 3, 2026 Read article",
+      "published": null,
+      "evidence": "official_index",
+      "source": "Sunday Robotics",
+      "first_seen": "2026-12-05"
+    },
+    "http://arxiv.org/abs/2612.06308v1": {
+      "url": "http://arxiv.org/abs/2612.06308v1",
+      "title": "Introspective Features for Failure Prediction in Vision-Language-Action Models",
+      "published": "2026-12-03T18:59:09+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-05"
+    },
+    "http://arxiv.org/abs/2612.06301v1": {
+      "url": "http://arxiv.org/abs/2612.06301v1",
+      "title": "Agentic Policies: A Tutorial",
+      "published": "2026-12-03T18:58:38+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-05"
+    },
+    "http://arxiv.org/abs/2612.06289v1": {
+      "url": "http://arxiv.org/abs/2612.06289v1",
+      "title": "SuGA: Surgical Gradient Alignment for Multi-Task Robot Learning",
+      "published": "2026-12-03T18:55:48+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-05"
+    },
+    "http://arxiv.org/abs/2612.06252v1": {
+      "url": "http://arxiv.org/abs/2612.06252v1",
+      "title": "Agentic Data Curation: Coding Agents Can Train Policies to Privileged-Code Success Rates",
+      "published": "2026-12-03T18:43:37+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-05"
+    },
+    "http://arxiv.org/abs/2612.06090v1": {
+      "url": "http://arxiv.org/abs/2612.06090v1",
+      "title": "SageVLA-A2: Zero-Shot Instruction Following with Unified Autoregressive Reasoning",
+      "published": "2026-12-03T17:15:28+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-05"
+    },
+    "http://arxiv.org/abs/2612.06076v1": {
+      "url": "http://arxiv.org/abs/2612.06076v1",
+      "title": "Exploration through Splicing",
+      "published": "2026-12-03T17:02:40+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-05"
+    },
+    "http://arxiv.org/abs/2612.06043v1": {
+      "url": "http://arxiv.org/abs/2612.06043v1",
+      "title": "DemoPrior: Learning a One-Shot Demo-to-Action Policy for Unseen Robot Tasks",
+      "published": "2026-12-03T16:43:12+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-05"
+    },
+    "http://arxiv.org/abs/2612.06021v1": {
+      "url": "http://arxiv.org/abs/2612.06021v1",
+      "title": "Fast-RUA: Post-Training a Real-Time Robot-Use Agent",
+      "published": "2026-12-03T16:30:21+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-05"
+    },
+    "http://arxiv.org/abs/2612.05971v1": {
+      "url": "http://arxiv.org/abs/2612.05971v1",
+      "title": "Next-WAM: Any-to-any World Action Model for Robotic Manipulation",
+      "published": "2026-12-03T15:56:28+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-05"
+    },
+    "http://arxiv.org/abs/2612.05887v1": {
+      "url": "http://arxiv.org/abs/2612.05887v1",
+      "title": "What Does My Plan Change? Learning Plan-Conditioned Agent Responses from Matched Interventions",
+      "published": "2026-12-03T15:14:43+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-05"
+    },
+    "http://arxiv.org/abs/2612.05836v1": {
+      "url": "http://arxiv.org/abs/2612.05836v1",
+      "title": "Beyond Motion Execution: Benchmarking Embodied Agents on Wet-Lab Operations and Procedures",
+      "published": "2026-12-03T14:47:05+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-05"
+    },
+    "http://arxiv.org/abs/2612.05833v1": {
+      "url": "http://arxiv.org/abs/2612.05833v1",
+      "title": "ADLIB: Agentic Motion Adaptation on Demand for Humanoid Loco-Manipulation with Improvised Behaviors",
+      "published": "2026-12-03T14:45:34+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-05"
+    },
+    "http://arxiv.org/abs/2612.05803v1": {
+      "url": "http://arxiv.org/abs/2612.05803v1",
+      "title": "Cosmos as a Few-Shot Robot Learner",
+      "published": "2026-12-03T14:29:04+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-05"
+    },
+    "http://arxiv.org/abs/2612.05789v1": {
+      "url": "http://arxiv.org/abs/2612.05789v1",
+      "title": "Learning Task Completion: Unified Training for VLA and Egocentric Video",
+      "published": "2026-12-03T14:23:46+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-05"
+    },
+    "http://arxiv.org/abs/2612.05733v1": {
+      "url": "http://arxiv.org/abs/2612.05733v1",
+      "title": "Think Less, Act Better: Adaptive Reasoning for Vision-Language-Action Models",
+      "published": "2026-12-03T14:01:56+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-05"
+    },
+    "http://arxiv.org/abs/2612.05699v1": {
+      "url": "http://arxiv.org/abs/2612.05699v1",
+      "title": "What Transfers to Action: Linking VLM Capabilities to VLA Performance",
+      "published": "2026-12-03T13:43:02+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-05"
+    },
+    "http://arxiv.org/abs/2612.05666v1": {
+      "url": "http://arxiv.org/abs/2612.05666v1",
+      "title": "Thor2: Force-Aware Humanoid Whole-Body Control from Aligned Motion-Force Priors",
+      "published": "2026-12-03T13:19:14+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-05"
+    },
+    "http://arxiv.org/abs/2612.05650v1": {
+      "url": "http://arxiv.org/abs/2612.05650v1",
+      "title": "When Does a Small VLA Pay Off? A Controlled Study of SmolVLA and Diffusion Policy on PushT",
+      "published": "2026-12-03T13:11:56+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-05"
+    },
+    "http://arxiv.org/abs/2612.05648v1": {
+      "url": "http://arxiv.org/abs/2612.05648v1",
+      "title": "Evidence-Grounded Trajectory Diagnosis for Robot Harness Improvement",
+      "published": "2026-12-03T13:09:29+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-05"
+    },
+    "http://arxiv.org/abs/2612.05635v1": {
+      "url": "http://arxiv.org/abs/2612.05635v1",
+      "title": "Imitation Policies Fail Between Contacts: From Target Capability to Data Requirements",
+      "published": "2026-12-03T13:04:10+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-05"
+    },
+    "http://arxiv.org/abs/2612.05631v1": {
+      "url": "http://arxiv.org/abs/2612.05631v1",
+      "title": "GuidedVTLA: Where Proactive Tactile Guidance Meets Reactive Tactile Refinement",
+      "published": "2026-12-03T13:00:39+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-05"
+    },
+    "http://arxiv.org/abs/2612.05625v1": {
+      "url": "http://arxiv.org/abs/2612.05625v1",
+      "title": "Act with Sight, Verify by Touch: Adapting VLAs to Object Insertion via Tactile Memory Retrieval",
+      "published": "2026-12-03T12:58:02+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-05"
+    },
+    "http://arxiv.org/abs/2612.05579v1": {
+      "url": "http://arxiv.org/abs/2612.05579v1",
+      "title": "Agentic Hill Climbing: Test-Time Policy Optimization for Robot Learning",
+      "published": "2026-12-03T12:30:51+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-05"
+    },
+    "http://arxiv.org/abs/2612.05553v1": {
+      "url": "http://arxiv.org/abs/2612.05553v1",
+      "title": "World as Interface: Unlocking Frontier Agents for Embodied Navigation through Interactive 3D Worlds",
+      "published": "2026-12-03T12:07:52+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-05"
+    },
+    "http://arxiv.org/abs/2612.05478v1": {
+      "url": "http://arxiv.org/abs/2612.05478v1",
+      "title": "FSC-PPO: Multi-Agent Reinforcement Learning on ORCA Feasible Velocity Sets for Safe Navigation",
+      "published": "2026-12-03T11:04:27+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-05"
+    },
+    "http://arxiv.org/abs/2612.05317v1": {
+      "url": "http://arxiv.org/abs/2612.05317v1",
+      "title": "Pass-Critic: A Phase-Semantic Critic with Online-to-Offline Memory for Deployed Vision-Language-Action Policies",
+      "published": "2026-12-03T09:19:27+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-05"
+    },
+    "http://arxiv.org/abs/2612.05284v1": {
+      "url": "http://arxiv.org/abs/2612.05284v1",
+      "title": "Robots Should Not Start Over",
+      "published": "2026-12-03T09:03:11+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-05"
+    },
+    "http://arxiv.org/abs/2612.05268v1": {
+      "url": "http://arxiv.org/abs/2612.05268v1",
+      "title": "CrossWAM: Imagine, Execute, Refine for Zero-Shot Cross-Embodiment Manipulation",
+      "published": "2026-12-03T08:51:17+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-05"
+    },
+    "http://arxiv.org/abs/2612.05221v1": {
+      "url": "http://arxiv.org/abs/2612.05221v1",
+      "title": "StriPE: A Phase-Aware Two-Stage Training Framework for Effective and Efficient Robotic Manipulation",
+      "published": "2026-12-03T08:23:13+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-05"
+    },
+    "http://arxiv.org/abs/2612.05206v1": {
+      "url": "http://arxiv.org/abs/2612.05206v1",
+      "title": "Dual-Channel Human Intervention Learning and Variable Residual Authority for Frozen-VLA Residual RL",
+      "published": "2026-12-03T08:14:21+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-05"
     }
   },
   "initialized": true,
   "baseline_day": "2026-11-18",
-  "last_run": "2026-12-03T23:51:15.943501+08:00"
+  "last_run": "2026-12-05T05:28:27.866502+08:00"
 }
