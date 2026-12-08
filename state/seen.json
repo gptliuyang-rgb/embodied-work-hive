@@ -2527,9 +2527,257 @@
       "evidence": "paper_metadata",
       "source": "arXiv Robotics Agents",
       "first_seen": "2026-12-05"
+    },
+    "https://www.anthropic.com/research/social-science-rct": {
+      "url": "https://www.anthropic.com/research/social-science-rct",
+      "title": "Can coding agents accelerate social science?",
+      "published": null,
+      "evidence": "official_index",
+      "source": "Anthropic Research",
+      "first_seen": "2026-12-08"
+    },
+    "http://arxiv.org/abs/2612.08651v1": {
+      "url": "http://arxiv.org/abs/2612.08651v1",
+      "title": "ESM-VLA: Event-Linked Spatial Memory for Hierarchical Robot Manipulation in Simulation",
+      "published": "2026-12-05T07:27:56+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-08"
+    },
+    "http://arxiv.org/abs/2612.08637v1": {
+      "url": "http://arxiv.org/abs/2612.08637v1",
+      "title": "TeamEgoWAM: A Joint World-Action Model for Egocentric Teams",
+      "published": "2026-12-05T07:11:50+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-08"
+    },
+    "http://arxiv.org/abs/2612.08624v1": {
+      "url": "http://arxiv.org/abs/2612.08624v1",
+      "title": "System 0.5: Learning to Restore Nominal VLA Execution Under Unknown Low-Level Changes",
+      "published": "2026-12-05T06:40:53+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-08"
+    },
+    "http://arxiv.org/abs/2612.08621v1": {
+      "url": "http://arxiv.org/abs/2612.08621v1",
+      "title": "DETOX: Runtime Defense for Vision-Language-Action Models under Attack",
+      "published": "2026-12-05T06:37:50+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-08"
+    },
+    "http://arxiv.org/abs/2612.08606v1": {
+      "url": "http://arxiv.org/abs/2612.08606v1",
+      "title": "RoVLA: Hierarchical Ground-and-Align Post-Training for Video-Pretrained VLAs",
+      "published": "2026-12-05T06:00:38+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-08"
+    },
+    "http://arxiv.org/abs/2612.08595v1": {
+      "url": "http://arxiv.org/abs/2612.08595v1",
+      "title": "Mixed-Initiative Hierarchical Robot Control with Procedural Memory",
+      "published": "2026-12-05T05:48:25+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-08"
+    },
+    "http://arxiv.org/abs/2612.08583v1": {
+      "url": "http://arxiv.org/abs/2612.08583v1",
+      "title": "Who Moved the Robot? Humanoid Datasets Remember Their Operators",
+      "published": "2026-12-05T05:18:41+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-08"
+    },
+    "http://arxiv.org/abs/2612.08581v1": {
+      "url": "http://arxiv.org/abs/2612.08581v1",
+      "title": "EdgeWAM: An Efficient One-Step World Action Model for Low-Cost Edge Device Manipulation",
+      "published": "2026-12-05T05:13:52+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-08"
+    },
+    "http://arxiv.org/abs/2612.08579v1": {
+      "url": "http://arxiv.org/abs/2612.08579v1",
+      "title": "Room-Mapping Robot: Comparing Frontier, RL and LLM Exploration",
+      "published": "2026-12-05T05:11:07+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-08"
+    },
+    "http://arxiv.org/abs/2612.08462v1": {
+      "url": "http://arxiv.org/abs/2612.08462v1",
+      "title": "Remember Where It Was: Language-Indexed Spatial Memory for Embodied Instruction Following",
+      "published": "2026-12-05T00:56:26+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-08"
+    },
+    "http://arxiv.org/abs/2612.08445v1": {
+      "url": "http://arxiv.org/abs/2612.08445v1",
+      "title": "GrowMoE: A Growing Mixture of Experts for Lifelong Reinforcement Learning of Vision-Language-Action Policies",
+      "published": "2026-12-05T00:23:13+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-08"
+    },
+    "http://arxiv.org/abs/2612.08289v1": {
+      "url": "http://arxiv.org/abs/2612.08289v1",
+      "title": "SPM: Surgical Plasticity Maintenance for Lifelong Reinforcement Learning in Big-World Environments",
+      "published": "2026-12-04T20:23:09+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-08"
+    },
+    "http://arxiv.org/abs/2612.08233v1": {
+      "url": "http://arxiv.org/abs/2612.08233v1",
+      "title": "Jailbreaking Robot Coding Agents via Sequential Decomposition Attacks",
+      "published": "2026-12-04T19:26:37+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-08"
+    },
+    "http://arxiv.org/abs/2612.08215v1": {
+      "url": "http://arxiv.org/abs/2612.08215v1",
+      "title": "From a Few Demos to the Whole Table: Active Noise Maps for Spatial Generalization of VLA Policies",
+      "published": "2026-12-04T19:07:25+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-08"
+    },
+    "http://arxiv.org/abs/2612.07941v1": {
+      "url": "http://arxiv.org/abs/2612.07941v1",
+      "title": "Denoising Predictive Coding: End-to-End Generative World Models",
+      "published": "2026-12-04T18:41:07+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-08"
+    },
+    "http://arxiv.org/abs/2612.07934v1": {
+      "url": "http://arxiv.org/abs/2612.07934v1",
+      "title": "Cléo: From Robot-Use To Robot-Dev Agents",
+      "published": "2026-12-04T18:34:49+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-08"
+    },
+    "http://arxiv.org/abs/2612.07906v1": {
+      "url": "http://arxiv.org/abs/2612.07906v1",
+      "title": "TempoLAM: Stable Event Content and Adaptive Temporal Alignment for Long-Horizon Manipulation",
+      "published": "2026-12-04T18:10:48+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-08"
+    },
+    "http://arxiv.org/abs/2612.07779v1": {
+      "url": "http://arxiv.org/abs/2612.07779v1",
+      "title": "Invariance Is Not Enough: Action-Grounding for Distractor-Robust Planning with JEPA World Models",
+      "published": "2026-12-04T16:41:34+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-08"
+    },
+    "http://arxiv.org/abs/2612.07734v1": {
+      "url": "http://arxiv.org/abs/2612.07734v1",
+      "title": "LiteVA: A Compact Task-Conditioned Vision-Action Policy for Real-Time Industrial Manipulation",
+      "published": "2026-12-04T16:10:25+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-08"
+    },
+    "http://arxiv.org/abs/2612.07450v1": {
+      "url": "http://arxiv.org/abs/2612.07450v1",
+      "title": "AM-TEC: Action-Relevant Multimodal Token Routing via Expert Choice in Vision-Language-Action Models",
+      "published": "2026-12-04T13:20:59+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-08"
+    },
+    "http://arxiv.org/abs/2612.07435v1": {
+      "url": "http://arxiv.org/abs/2612.07435v1",
+      "title": "AgentHOI: A Promptable Agentic Framework for Robust Humanoid-Object Interaction",
+      "published": "2026-12-04T13:12:28+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-08"
+    },
+    "http://arxiv.org/abs/2612.07222v1": {
+      "url": "http://arxiv.org/abs/2612.07222v1",
+      "title": "STIER: Stereo-Anchored, Identity-Aware Metric 4D Hand Egocentric Reconstruction for Robot Learning",
+      "published": "2026-12-04T10:21:10+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-08"
+    },
+    "http://arxiv.org/abs/2612.07122v1": {
+      "url": "http://arxiv.org/abs/2612.07122v1",
+      "title": "Same Look, Different Physics: Active Online Physical Identification for Precise Manipulation",
+      "published": "2026-12-04T09:15:16+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-08"
+    },
+    "http://arxiv.org/abs/2612.07090v1": {
+      "url": "http://arxiv.org/abs/2612.07090v1",
+      "title": "MaD-WAM: Unified Masked Discrete World-Action Modeling",
+      "published": "2026-12-04T08:52:10+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-08"
+    },
+    "http://arxiv.org/abs/2612.07080v1": {
+      "url": "http://arxiv.org/abs/2612.07080v1",
+      "title": "BennuFork: Scaling Agent Forks at Development Time for LLM-Free Robot Policies",
+      "published": "2026-12-04T08:44:16+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-08"
+    },
+    "http://arxiv.org/abs/2612.07033v1": {
+      "url": "http://arxiv.org/abs/2612.07033v1",
+      "title": "Sight-RLT: Control-Oriented RL Tokens from Vision-Language-Action Models",
+      "published": "2026-12-04T08:03:24+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-08"
+    },
+    "http://arxiv.org/abs/2612.07016v1": {
+      "url": "http://arxiv.org/abs/2612.07016v1",
+      "title": "EleNav: Sim-to-Real Social Navigation in Dynamic Elevator Scenes with a Code World Model",
+      "published": "2026-12-04T07:45:31+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-08"
+    },
+    "http://arxiv.org/abs/2612.07000v1": {
+      "url": "http://arxiv.org/abs/2612.07000v1",
+      "title": "From Expert Paths to Task Failure: Visual Backdoors in MoE Robot Policies",
+      "published": "2026-12-04T07:29:44+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-08"
+    },
+    "http://arxiv.org/abs/2612.06958v1": {
+      "url": "http://arxiv.org/abs/2612.06958v1",
+      "title": "Genie Master-Harness: An Embodied Continual Harness for Persistent Multi-Robot Work",
+      "published": "2026-12-04T06:47:00+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-08"
+    },
+    "http://arxiv.org/abs/2612.06941v1": {
+      "url": "http://arxiv.org/abs/2612.06941v1",
+      "title": "TRACE: Tracking Intra- and Inter-Chunk Evolution via Action-to-Action Attention for VLA Failure Detection",
+      "published": "2026-12-04T06:27:24+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-08"
     }
   },
   "initialized": true,
   "baseline_day": "2026-11-18",
-  "last_run": "2026-12-07T05:15:49.336266+08:00"
+  "last_run": "2026-12-08T10:57:30.528019+08:00"
 }
