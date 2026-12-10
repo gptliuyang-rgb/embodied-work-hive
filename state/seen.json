@@ -3023,9 +3023,257 @@
       "evidence": "paper_metadata",
       "source": "arXiv Robotics Agents",
       "first_seen": "2026-12-09"
+    },
+    "https://www.anthropic.com/research/multi-agent-governance": {
+      "url": "https://www.anthropic.com/research/multi-agent-governance",
+      "title": "The political economy of multi-agent governance",
+      "published": null,
+      "evidence": "official_index",
+      "source": "Anthropic Research",
+      "first_seen": "2026-12-10"
+    },
+    "http://arxiv.org/abs/2612.15277v1": {
+      "url": "http://arxiv.org/abs/2612.15277v1",
+      "title": "Steer-S1: Scaling World-Action Models via Steerability Pretraining",
+      "published": "2026-12-09T16:40:52+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-10"
+    },
+    "http://arxiv.org/abs/2612.15228v1": {
+      "url": "http://arxiv.org/abs/2612.15228v1",
+      "title": "RoboExam: A Shared-Task Benchmark for Robotic Components and Systems",
+      "published": "2026-12-09T16:17:02+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-10"
+    },
+    "http://arxiv.org/abs/2612.15210v1": {
+      "url": "http://arxiv.org/abs/2612.15210v1",
+      "title": "GeoAuto: Output-Level Geometry Supervision for Driving VLAs",
+      "published": "2026-12-09T16:01:04+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-10"
+    },
+    "http://arxiv.org/abs/2612.15208v1": {
+      "url": "http://arxiv.org/abs/2612.15208v1",
+      "title": "Genius-Holo: Unified Robot Learning with Semantic World Prediction",
+      "published": "2026-12-09T15:59:55+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-10"
+    },
+    "http://arxiv.org/abs/2612.15199v1": {
+      "url": "http://arxiv.org/abs/2612.15199v1",
+      "title": "DejaWorld: Scaling Action-Conditioned World Models through In-Context Dynamics Grounding",
+      "published": "2026-12-09T15:55:27+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-10"
+    },
+    "http://arxiv.org/abs/2612.15177v1": {
+      "url": "http://arxiv.org/abs/2612.15177v1",
+      "title": "Atom-0.5: Continual Pretraining of World Action Models from Human Egocentric and Robot Data",
+      "published": "2026-12-09T15:44:33+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-10"
+    },
+    "http://arxiv.org/abs/2612.15093v1": {
+      "url": "http://arxiv.org/abs/2612.15093v1",
+      "title": "RoboLive: Real-Time Robot Manipulation with Vision Language Models through Latent Grounding",
+      "published": "2026-12-09T14:50:48+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-10"
+    },
+    "http://arxiv.org/abs/2612.14937v1": {
+      "url": "http://arxiv.org/abs/2612.14937v1",
+      "title": "SoRoLily: Coupling Strain-based Models with Unsteady Flow for Soft Robot Simulation",
+      "published": "2026-12-09T13:08:55+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-10"
+    },
+    "http://arxiv.org/abs/2612.14929v1": {
+      "url": "http://arxiv.org/abs/2612.14929v1",
+      "title": "SpecRUA: Speculative Robot-Use Agents",
+      "published": "2026-12-09T13:03:49+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-10"
+    },
+    "http://arxiv.org/abs/2612.14886v1": {
+      "url": "http://arxiv.org/abs/2612.14886v1",
+      "title": "PRESAGE: Predictive RErouting for Safe Action GEneration",
+      "published": "2026-12-09T12:27:04+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-10"
+    },
+    "http://arxiv.org/abs/2612.14847v1": {
+      "url": "http://arxiv.org/abs/2612.14847v1",
+      "title": "FairACT: Evaluating Demographic Fairness in Vision-Language-Action Models",
+      "published": "2026-12-09T11:58:50+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-10"
+    },
+    "http://arxiv.org/abs/2612.14717v1": {
+      "url": "http://arxiv.org/abs/2612.14717v1",
+      "title": "FlashVLA: Wiener-Gated Asynchronous Event-VLA for High-Speed, Extreme Low-Light, and 3D Dynamic Manipulation",
+      "published": "2026-12-09T10:16:18+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-10"
+    },
+    "http://arxiv.org/abs/2612.14682v1": {
+      "url": "http://arxiv.org/abs/2612.14682v1",
+      "title": "Loss Goes Down, the Robot Picks the Wrong Bowl: Embodied Priors Make Coding Agents Lifelong Robot Learners",
+      "published": "2026-12-09T09:55:32+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-10"
+    },
+    "http://arxiv.org/abs/2612.14599v1": {
+      "url": "http://arxiv.org/abs/2612.14599v1",
+      "title": "GeoAct: Explicit Geometric Action Decoding for Vision-Language-Action Models",
+      "published": "2026-12-09T08:57:29+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-10"
+    },
+    "http://arxiv.org/abs/2612.14572v1": {
+      "url": "http://arxiv.org/abs/2612.14572v1",
+      "title": "Wait and Go: Emergent Social Navigation Learned from Unrendered Crowds",
+      "published": "2026-12-09T08:39:53+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-10"
+    },
+    "http://arxiv.org/abs/2612.14496v1": {
+      "url": "http://arxiv.org/abs/2612.14496v1",
+      "title": "PRUDENT-Nav: A Deliberative Harness for Reliable Lifelong Embodied Navigation",
+      "published": "2026-12-09T07:35:59+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-10"
+    },
+    "http://arxiv.org/abs/2612.14488v1": {
+      "url": "http://arxiv.org/abs/2612.14488v1",
+      "title": "ViewLA: Recovering Frozen VLA Performance through Active Camera Control",
+      "published": "2026-12-09T07:23:49+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-10"
+    },
+    "http://arxiv.org/abs/2612.14455v1": {
+      "url": "http://arxiv.org/abs/2612.14455v1",
+      "title": "EXSM: A Compiled Physical Self-Model Framework for Embodied Foundation Models",
+      "published": "2026-12-09T06:56:34+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-10"
+    },
+    "http://arxiv.org/abs/2612.14443v1": {
+      "url": "http://arxiv.org/abs/2612.14443v1",
+      "title": "Dynamics-Supervised Continuous Action Learning",
+      "published": "2026-12-09T06:46:00+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-10"
+    },
+    "http://arxiv.org/abs/2612.14417v1": {
+      "url": "http://arxiv.org/abs/2612.14417v1",
+      "title": "Large Language Models Can Edit Robot Policies in Weight Space",
+      "published": "2026-12-09T06:15:41+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-10"
+    },
+    "http://arxiv.org/abs/2612.14407v1": {
+      "url": "http://arxiv.org/abs/2612.14407v1",
+      "title": "Physical-Action Distillation: Learning VLA Policies from Heterogeneous Black-Box Teachers",
+      "published": "2026-12-09T06:07:07+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-10"
+    },
+    "http://arxiv.org/abs/2612.14392v1": {
+      "url": "http://arxiv.org/abs/2612.14392v1",
+      "title": "SCALE: Correcting Scale Drift with Contamination-Agnostic Loop Closure in Geometric Foundation-Model SLAM",
+      "published": "2026-12-09T05:51:30+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-10"
+    },
+    "http://arxiv.org/abs/2612.14391v1": {
+      "url": "http://arxiv.org/abs/2612.14391v1",
+      "title": "ASAP-3R: Towards Training-Free Extreme Sparsity in Geometric Foundation Models",
+      "published": "2026-12-09T05:51:09+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-10"
+    },
+    "http://arxiv.org/abs/2612.14388v1": {
+      "url": "http://arxiv.org/abs/2612.14388v1",
+      "title": "RoboMemo: Semantic-Guided Online Memory for Long-Horizon Vision-Language-Action Policies",
+      "published": "2026-12-09T05:47:24+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-10"
+    },
+    "http://arxiv.org/abs/2612.14378v1": {
+      "url": "http://arxiv.org/abs/2612.14378v1",
+      "title": "Dataset as Policy: Generalizing Dexterity through Agentic Composition",
+      "published": "2026-12-09T05:40:24+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-10"
+    },
+    "http://arxiv.org/abs/2612.14377v1": {
+      "url": "http://arxiv.org/abs/2612.14377v1",
+      "title": "MobileRUA: An Agent Framework for Household Mobile Manipulation",
+      "published": "2026-12-09T05:40:09+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-10"
+    },
+    "http://arxiv.org/abs/2612.14359v1": {
+      "url": "http://arxiv.org/abs/2612.14359v1",
+      "title": "Adaptive Sensing for Cooperative Multi-Agent Reinforcement Learning",
+      "published": "2026-12-09T05:20:15+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-10"
+    },
+    "http://arxiv.org/abs/2612.14355v1": {
+      "url": "http://arxiv.org/abs/2612.14355v1",
+      "title": "Bind-and-Reconstruct Post-Training for VLA In-Context Learning",
+      "published": "2026-12-09T05:13:35+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-10"
+    },
+    "http://arxiv.org/abs/2612.14348v1": {
+      "url": "http://arxiv.org/abs/2612.14348v1",
+      "title": "Balanced Population Evolution for Coordinated Teamplay in Multi-Agent Robot Soccer",
+      "published": "2026-12-09T05:09:18+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-10"
+    },
+    "http://arxiv.org/abs/2612.14342v1": {
+      "url": "http://arxiv.org/abs/2612.14342v1",
+      "title": "RayWrist: Geometry-Guided Wrist-Token Completion for Frozen Vision-Language-Action Models",
+      "published": "2026-12-09T05:04:43+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-10"
     }
   },
   "initialized": true,
   "baseline_day": "2026-11-18",
-  "last_run": "2026-12-09T08:04:09.088684+08:00"
+  "last_run": "2026-12-10T12:07:04.374684+08:00"
 }

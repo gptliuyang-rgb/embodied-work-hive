@@ -1,4 +1,4 @@
-# 具身智能技术雷达 · 2026-12-09
+# 具身智能技术雷达 · 2026-12-10
 
 时区：Asia/Shanghai。以下为公开来源线索，所有技术结论均需阅读原文确认。
 
@@ -10,77 +10,77 @@
 
 ## 来源线索
 
-### 1. GEN-1 .6 / Accelerating Pretraining We’ve been improving our pretraining engine to produce more capable models faster. The result is GEN-1 .6: a new class of models that outperform GEN-1.5 with 1.4% of the compute in 1 day, instead of 8 months. 1 min read December 8, 2026 Orange
+### 1. The political economy of multi-agent governance
 
-来源：Generalist AI · 发表时间：未从索引确认，需查原文
+来源：Anthropic Research · 发表时间：未从索引确认，需查原文
 
-[查看原始来源](<https://generalistai.com/blog/gen-1.6>) · 证据类型：official_index
+[查看原始来源](<https://www.anthropic.com/research/multi-agent-governance>) · 证据类型：official_index
 
-### 2. ContactForge: Amortizing Dexterous Skill Learning via a Shared Contact-Centric World Model
+### 2. Steer-S1: Scaling World-Action Models via Steerability Pretraining
 
-来源：arXiv Robotics Agents · 发表时间：2026-12-07T18:58:35+00:00
+来源：arXiv Robotics Agents · 发表时间：2026-12-09T16:40:52+00:00
 
-[查看原始来源](<http://arxiv.org/abs/2612.11705v1>) · 证据类型：paper_metadata
+[查看原始来源](<http://arxiv.org/abs/2612.15277v1>) · 证据类型：paper_metadata
 
-### 3. From Words to Rows: Prompt-Conditioned Real-Time Semantic Mapping for Agricultural Robots
+### 3. RoboExam: A Shared-Task Benchmark for Robotic Components and Systems
 
-来源：arXiv Robotics Agents · 发表时间：2026-12-07T18:39:48+00:00
+来源：arXiv Robotics Agents · 发表时间：2026-12-09T16:17:02+00:00
 
-[查看原始来源](<http://arxiv.org/abs/2612.11650v1>) · 证据类型：paper_metadata
+[查看原始来源](<http://arxiv.org/abs/2612.15228v1>) · 证据类型：paper_metadata
 
-### 4. SpaVLA: From Explicit 3D Spatial Understanding to Robotic Manipulation
+### 4. GeoAuto: Output-Level Geometry Supervision for Driving VLAs
 
-来源：arXiv Robotics Agents · 发表时间：2026-12-07T18:25:25+00:00
+来源：arXiv Robotics Agents · 发表时间：2026-12-09T16:01:04+00:00
 
-[查看原始来源](<http://arxiv.org/abs/2612.11628v1>) · 证据类型：paper_metadata
+[查看原始来源](<http://arxiv.org/abs/2612.15210v1>) · 证据类型：paper_metadata
 
-### 5. GEAR-Nav: Geometric Energy-Guided Aggregation and Refinement for Vision-Language Navigation
+### 5. Genius-Holo: Unified Robot Learning with Semantic World Prediction
 
-来源：arXiv Robotics Agents · 发表时间：2026-12-07T17:44:37+00:00
+来源：arXiv Robotics Agents · 发表时间：2026-12-09T15:59:55+00:00
 
-[查看原始来源](<http://arxiv.org/abs/2612.11564v1>) · 证据类型：paper_metadata
+[查看原始来源](<http://arxiv.org/abs/2612.15208v1>) · 证据类型：paper_metadata
 
-### 6. Humanoid World: A Comprehensive Benchmark for Humanoid Loco-Manipulation from Simulation to the Real World
+### 6. DejaWorld: Scaling Action-Conditioned World Models through In-Context Dynamics Grounding
 
-来源：arXiv Robotics Agents · 发表时间：2026-12-07T17:05:02+00:00
+来源：arXiv Robotics Agents · 发表时间：2026-12-09T15:55:27+00:00
 
-[查看原始来源](<http://arxiv.org/abs/2612.11498v1>) · 证据类型：paper_metadata
+[查看原始来源](<http://arxiv.org/abs/2612.15199v1>) · 证据类型：paper_metadata
 
-### 7. From Hesitation to Decision: Guiding Robotic Actions through Introspective Attention Dynamics
+### 7. Atom-0.5: Continual Pretraining of World Action Models from Human Egocentric and Robot Data
 
-来源：arXiv Robotics Agents · 发表时间：2026-12-07T16:13:45+00:00
+来源：arXiv Robotics Agents · 发表时间：2026-12-09T15:44:33+00:00
 
-[查看原始来源](<http://arxiv.org/abs/2612.11385v1>) · 证据类型：paper_metadata
+[查看原始来源](<http://arxiv.org/abs/2612.15177v1>) · 证据类型：paper_metadata
 
-### 8. Learn to Drive, Then Drive to Learn: Re-Querying World-Model Experts for One Closed-Loop Policy
+### 8. RoboLive: Real-Time Robot Manipulation with Vision Language Models through Latent Grounding
 
-来源：arXiv Robotics Agents · 发表时间：2026-12-07T14:38:40+00:00
+来源：arXiv Robotics Agents · 发表时间：2026-12-09T14:50:48+00:00
 
-[查看原始来源](<http://arxiv.org/abs/2612.11204v1>) · 证据类型：paper_metadata
+[查看原始来源](<http://arxiv.org/abs/2612.15093v1>) · 证据类型：paper_metadata
 
-### 9. AnyWM: One World Model Reads Any VLA's Trajectory to Anticipate Hidden Motion
+### 9. SoRoLily: Coupling Strain-based Models with Unsteady Flow for Soft Robot Simulation
 
-来源：arXiv Robotics Agents · 发表时间：2026-12-07T13:58:24+00:00
+来源：arXiv Robotics Agents · 发表时间：2026-12-09T13:08:55+00:00
 
-[查看原始来源](<http://arxiv.org/abs/2612.11135v1>) · 证据类型：paper_metadata
+[查看原始来源](<http://arxiv.org/abs/2612.14937v1>) · 证据类型：paper_metadata
 
-### 10. ActionTTT: Geometry-Grounded Test-Time Training for Driving Action Models
+### 10. SpecRUA: Speculative Robot-Use Agents
 
-来源：arXiv Robotics Agents · 发表时间：2026-12-07T13:52:28+00:00
+来源：arXiv Robotics Agents · 发表时间：2026-12-09T13:03:49+00:00
 
-[查看原始来源](<http://arxiv.org/abs/2612.11112v1>) · 证据类型：paper_metadata
+[查看原始来源](<http://arxiv.org/abs/2612.14929v1>) · 证据类型：paper_metadata
 
-### 11. RUAcc-3D: Toward Practical Robot-Use Agents via Chip and Harness Co-Design
+### 11. PRESAGE: Predictive RErouting for Safe Action GEneration
 
-来源：arXiv Robotics Agents · 发表时间：2026-12-07T13:50:16+00:00
+来源：arXiv Robotics Agents · 发表时间：2026-12-09T12:27:04+00:00
 
-[查看原始来源](<http://arxiv.org/abs/2612.11103v1>) · 证据类型：paper_metadata
+[查看原始来源](<http://arxiv.org/abs/2612.14886v1>) · 证据类型：paper_metadata
 
-### 12. R$^2$SI: Recursive Robot Self-Improvement for Generalizable Embodied Agents
+### 12. FairACT: Evaluating Demographic Fairness in Vision-Language-Action Models
 
-来源：arXiv Robotics Agents · 发表时间：2026-12-07T13:14:37+00:00
+来源：arXiv Robotics Agents · 发表时间：2026-12-09T11:58:50+00:00
 
-[查看原始来源](<http://arxiv.org/abs/2612.11024v1>) · 证据类型：paper_metadata
+[查看原始来源](<http://arxiv.org/abs/2612.14847v1>) · 证据类型：paper_metadata
 
 ## 来源健康状态
 
@@ -88,7 +88,7 @@
 - Sunday Robotics：ok，匹配 4 条
 - Physical Intelligence：failed，匹配 0 条（HTTPError 429）
 - Dyna Robotics：ok，匹配 7 条
-- Anthropic Research：ok，匹配 2 条
+- Anthropic Research：ok，匹配 3 条
 - Anthropic Engineering：ok，匹配 9 条
 - OpenAI：ok，匹配 1 条
 - arXiv Robotics Agents：ok，匹配 30 条
