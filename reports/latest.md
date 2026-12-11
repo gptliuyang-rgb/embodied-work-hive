@@ -1,86 +1,86 @@
-# 具身智能技术雷达 · 2026-12-10
+# 具身智能技术雷达 · 2026-12-11
 
 时区：Asia/Shanghai。以下为公开来源线索，所有技术结论均需阅读原文确认。
 
 按首次发现日期去重；首次发现不等于首次发表。
 
-本日发现 31 条，展示 12 条。
+本日发现 30 条，展示 12 条。
 
 未启用模型：当前为来源线索简报。
 
 ## 来源线索
 
-### 1. The political economy of multi-agent governance
+### 1. PhysHow: Grounding Procedural Knowledge into Physical Experience
 
-来源：Anthropic Research · 发表时间：未从索引确认，需查原文
+来源：arXiv Robotics Agents · 发表时间：2026-12-10T18:58:45+00:00
 
-[查看原始来源](<https://www.anthropic.com/research/multi-agent-governance>) · 证据类型：official_index
+[查看原始来源](<http://arxiv.org/abs/2612.17324v1>) · 证据类型：paper_metadata
 
-### 2. Steer-S1: Scaling World-Action Models via Steerability Pretraining
+### 2. CanonMimic: A Canonical Interface for Zero-Shot Motion Tracking on Unseen Humanoids
 
-来源：arXiv Robotics Agents · 发表时间：2026-12-09T16:40:52+00:00
+来源：arXiv Robotics Agents · 发表时间：2026-12-10T18:57:20+00:00
 
-[查看原始来源](<http://arxiv.org/abs/2612.15277v1>) · 证据类型：paper_metadata
+[查看原始来源](<http://arxiv.org/abs/2612.17317v1>) · 证据类型：paper_metadata
 
-### 3. RoboExam: A Shared-Task Benchmark for Robotic Components and Systems
+### 3. Warp Your View, Rethink Your Action: Geometry-Predictive VLA for Fine-Grained UAV Navigation
 
-来源：arXiv Robotics Agents · 发表时间：2026-12-09T16:17:02+00:00
+来源：arXiv Robotics Agents · 发表时间：2026-12-10T17:59:09+00:00
 
-[查看原始来源](<http://arxiv.org/abs/2612.15228v1>) · 证据类型：paper_metadata
+[查看原始来源](<http://arxiv.org/abs/2612.17206v1>) · 证据类型：paper_metadata
 
-### 4. GeoAuto: Output-Level Geometry Supervision for Driving VLAs
+### 4. PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent
 
-来源：arXiv Robotics Agents · 发表时间：2026-12-09T16:01:04+00:00
+来源：arXiv Robotics Agents · 发表时间：2026-12-10T17:37:58+00:00
 
-[查看原始来源](<http://arxiv.org/abs/2612.15210v1>) · 证据类型：paper_metadata
+[查看原始来源](<http://arxiv.org/abs/2612.17172v1>) · 证据类型：paper_metadata
 
-### 5. Genius-Holo: Unified Robot Learning with Semantic World Prediction
+### 5. Real-Time VLAs with World Model Foresight
 
-来源：arXiv Robotics Agents · 发表时间：2026-12-09T15:59:55+00:00
+来源：arXiv Robotics Agents · 发表时间：2026-12-10T17:13:33+00:00
 
-[查看原始来源](<http://arxiv.org/abs/2612.15208v1>) · 证据类型：paper_metadata
+[查看原始来源](<http://arxiv.org/abs/2612.17132v1>) · 证据类型：paper_metadata
 
-### 6. DejaWorld: Scaling Action-Conditioned World Models through In-Context Dynamics Grounding
+### 6. From My Robot to Yours: Turning Local Experience into Transferable Robot Skills
 
-来源：arXiv Robotics Agents · 发表时间：2026-12-09T15:55:27+00:00
+来源：arXiv Robotics Agents · 发表时间：2026-12-10T16:48:52+00:00
 
-[查看原始来源](<http://arxiv.org/abs/2612.15199v1>) · 证据类型：paper_metadata
+[查看原始来源](<http://arxiv.org/abs/2612.17072v1>) · 证据类型：paper_metadata
 
-### 7. Atom-0.5: Continual Pretraining of World Action Models from Human Egocentric and Robot Data
+### 7. DriveVerse: Agentic Driving World Modeling for Generation, Simulation and Evaluation
 
-来源：arXiv Robotics Agents · 发表时间：2026-12-09T15:44:33+00:00
+来源：arXiv Robotics Agents · 发表时间：2026-12-10T16:48:38+00:00
 
-[查看原始来源](<http://arxiv.org/abs/2612.15177v1>) · 证据类型：paper_metadata
+[查看原始来源](<http://arxiv.org/abs/2612.17071v1>) · 证据类型：paper_metadata
 
-### 8. RoboLive: Real-Time Robot Manipulation with Vision Language Models through Latent Grounding
+### 8. DoS-VLA: Distilling Optimized Safety Policies into Vision-Language-Action Models
 
-来源：arXiv Robotics Agents · 发表时间：2026-12-09T14:50:48+00:00
+来源：arXiv Robotics Agents · 发表时间：2026-12-10T16:15:30+00:00
 
-[查看原始来源](<http://arxiv.org/abs/2612.15093v1>) · 证据类型：paper_metadata
+[查看原始来源](<http://arxiv.org/abs/2612.17024v1>) · 证据类型：paper_metadata
 
-### 9. SoRoLily: Coupling Strain-based Models with Unsteady Flow for Soft Robot Simulation
+### 9. MiDiVLA: Pretraining Vision-Language-Action Models with Multi-Scale Decoupled Latent Actions from Internet Videos
 
-来源：arXiv Robotics Agents · 发表时间：2026-12-09T13:08:55+00:00
+来源：arXiv Robotics Agents · 发表时间：2026-12-10T15:22:19+00:00
 
-[查看原始来源](<http://arxiv.org/abs/2612.14937v1>) · 证据类型：paper_metadata
+[查看原始来源](<http://arxiv.org/abs/2612.16918v1>) · 证据类型：paper_metadata
 
-### 10. SpecRUA: Speculative Robot-Use Agents
+### 10. CodeScaff: From Agent-Written Programs to Zero-Shot Mobile Bimanual Visuomotor Policies
 
-来源：arXiv Robotics Agents · 发表时间：2026-12-09T13:03:49+00:00
+来源：arXiv Robotics Agents · 发表时间：2026-12-10T15:17:10+00:00
 
-[查看原始来源](<http://arxiv.org/abs/2612.14929v1>) · 证据类型：paper_metadata
+[查看原始来源](<http://arxiv.org/abs/2612.16912v1>) · 证据类型：paper_metadata
 
-### 11. PRESAGE: Predictive RErouting for Safe Action GEneration
+### 11. REVEAL: Agentic In-Hand Manipulation for Visual Exploration
 
-来源：arXiv Robotics Agents · 发表时间：2026-12-09T12:27:04+00:00
+来源：arXiv Robotics Agents · 发表时间：2026-12-10T14:50:55+00:00
 
-[查看原始来源](<http://arxiv.org/abs/2612.14886v1>) · 证据类型：paper_metadata
+[查看原始来源](<http://arxiv.org/abs/2612.16866v1>) · 证据类型：paper_metadata
 
-### 12. FairACT: Evaluating Demographic Fairness in Vision-Language-Action Models
+### 12. FleetClaw: An LLM-integrated coordination layer to increase operator situational awareness for heterogeneous robotic fleets with multimodal data sources
 
-来源：arXiv Robotics Agents · 发表时间：2026-12-09T11:58:50+00:00
+来源：arXiv Robotics Agents · 发表时间：2026-12-10T14:09:56+00:00
 
-[查看原始来源](<http://arxiv.org/abs/2612.14847v1>) · 证据类型：paper_metadata
+[查看原始来源](<http://arxiv.org/abs/2612.16809v1>) · 证据类型：paper_metadata
 
 ## 来源健康状态
 
