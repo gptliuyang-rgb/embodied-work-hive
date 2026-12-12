@@ -1,86 +1,16 @@
-# 具身智能技术雷达 · 2026-12-11
+# 具身智能技术雷达 · 2026-12-12
 
 时区：Asia/Shanghai。以下为公开来源线索，所有技术结论均需阅读原文确认。
 
 按首次发现日期去重；首次发现不等于首次发表。
 
-本日发现 30 条，展示 12 条。
+本日发现 0 条，展示 0 条。
 
 未启用模型：当前为来源线索简报。
 
 ## 来源线索
 
-### 1. PhysHow: Grounding Procedural Knowledge into Physical Experience
-
-来源：arXiv Robotics Agents · 发表时间：2026-12-10T18:58:45+00:00
-
-[查看原始来源](<http://arxiv.org/abs/2612.17324v1>) · 证据类型：paper_metadata
-
-### 2. CanonMimic: A Canonical Interface for Zero-Shot Motion Tracking on Unseen Humanoids
-
-来源：arXiv Robotics Agents · 发表时间：2026-12-10T18:57:20+00:00
-
-[查看原始来源](<http://arxiv.org/abs/2612.17317v1>) · 证据类型：paper_metadata
-
-### 3. Warp Your View, Rethink Your Action: Geometry-Predictive VLA for Fine-Grained UAV Navigation
-
-来源：arXiv Robotics Agents · 发表时间：2026-12-10T17:59:09+00:00
-
-[查看原始来源](<http://arxiv.org/abs/2612.17206v1>) · 证据类型：paper_metadata
-
-### 4. PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent
-
-来源：arXiv Robotics Agents · 发表时间：2026-12-10T17:37:58+00:00
-
-[查看原始来源](<http://arxiv.org/abs/2612.17172v1>) · 证据类型：paper_metadata
-
-### 5. Real-Time VLAs with World Model Foresight
-
-来源：arXiv Robotics Agents · 发表时间：2026-12-10T17:13:33+00:00
-
-[查看原始来源](<http://arxiv.org/abs/2612.17132v1>) · 证据类型：paper_metadata
-
-### 6. From My Robot to Yours: Turning Local Experience into Transferable Robot Skills
-
-来源：arXiv Robotics Agents · 发表时间：2026-12-10T16:48:52+00:00
-
-[查看原始来源](<http://arxiv.org/abs/2612.17072v1>) · 证据类型：paper_metadata
-
-### 7. DriveVerse: Agentic Driving World Modeling for Generation, Simulation and Evaluation
-
-来源：arXiv Robotics Agents · 发表时间：2026-12-10T16:48:38+00:00
-
-[查看原始来源](<http://arxiv.org/abs/2612.17071v1>) · 证据类型：paper_metadata
-
-### 8. DoS-VLA: Distilling Optimized Safety Policies into Vision-Language-Action Models
-
-来源：arXiv Robotics Agents · 发表时间：2026-12-10T16:15:30+00:00
-
-[查看原始来源](<http://arxiv.org/abs/2612.17024v1>) · 证据类型：paper_metadata
-
-### 9. MiDiVLA: Pretraining Vision-Language-Action Models with Multi-Scale Decoupled Latent Actions from Internet Videos
-
-来源：arXiv Robotics Agents · 发表时间：2026-12-10T15:22:19+00:00
-
-[查看原始来源](<http://arxiv.org/abs/2612.16918v1>) · 证据类型：paper_metadata
-
-### 10. CodeScaff: From Agent-Written Programs to Zero-Shot Mobile Bimanual Visuomotor Policies
-
-来源：arXiv Robotics Agents · 发表时间：2026-12-10T15:17:10+00:00
-
-[查看原始来源](<http://arxiv.org/abs/2612.16912v1>) · 证据类型：paper_metadata
-
-### 11. REVEAL: Agentic In-Hand Manipulation for Visual Exploration
-
-来源：arXiv Robotics Agents · 发表时间：2026-12-10T14:50:55+00:00
-
-[查看原始来源](<http://arxiv.org/abs/2612.16866v1>) · 证据类型：paper_metadata
-
-### 12. FleetClaw: An LLM-integrated coordination layer to increase operator situational awareness for heterogeneous robotic fleets with multimodal data sources
-
-来源：arXiv Robotics Agents · 发表时间：2026-12-10T14:09:56+00:00
-
-[查看原始来源](<http://arxiv.org/abs/2612.16809v1>) · 证据类型：paper_metadata
+本次未发现新的匹配线索；请同时查看来源健康状态。
 
 ## 来源健康状态
 
