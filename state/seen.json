@@ -4215,9 +4215,17 @@
       "evidence": "paper_metadata",
       "source": "arXiv Robotics Agents",
       "first_seen": "2026-12-16"
+    },
+    "https://www.anthropic.com/research/agents-judgment-calls": {
+      "url": "https://www.anthropic.com/research/agents-judgment-calls",
+      "title": "How AI agents shape experts’ judgment calls",
+      "published": null,
+      "evidence": "official_index",
+      "source": "Anthropic Research",
+      "first_seen": "2026-12-17"
     }
   },
   "initialized": true,
   "baseline_day": "2026-11-18",
-  "last_run": "2026-12-16T14:32:21.586271+08:00"
+  "last_run": "2026-12-17T05:41:44.304499+08:00"
 }
