@@ -1,86 +1,86 @@
-# 具身智能技术雷达 · 2026-12-15
+# 具身智能技术雷达 · 2026-12-16
 
 时区：Asia/Shanghai。以下为公开来源线索，所有技术结论均需阅读原文确认。
 
 按首次发现日期去重；首次发现不等于首次发表。
 
-本日发现 31 条，展示 12 条。
+本日发现 30 条，展示 12 条。
 
 未启用模型：当前为来源线索简报。
 
 ## 来源线索
 
-### 1. Ollive AI keeps agents in check with the Decisions API and Codex
+### 1. PokeBot: Physics-Ready Digital Twins from a Phone and a Poke
 
-来源：OpenAI · 发表时间：2026-12-14T00:00:00+00:00
+来源：arXiv Robotics Agents · 发表时间：2026-12-15T18:59:02+00:00
 
-[查看原始来源](<https://openai.com/business/customer-stories/ollive-ai-decisions-api>) · 证据类型：official_feed
+[查看原始来源](<http://arxiv.org/abs/2612.25144v1>) · 证据类型：paper_metadata
 
-### 2. AtomHarness: Atomic-Level Harnessing for Efficient Agentic Robots
+### 2. RoboRSIBench: Benchmarking Recursive Self-Improvement in Embodied Agents
 
-来源：arXiv Robotics Agents · 发表时间：2026-12-14T18:59:36+00:00
+来源：arXiv Robotics Agents · 发表时间：2026-12-15T18:54:04+00:00
 
-[查看原始来源](<http://arxiv.org/abs/2612.22959v1>) · 证据类型：paper_metadata
+[查看原始来源](<http://arxiv.org/abs/2612.25122v1>) · 证据类型：paper_metadata
 
-### 3. Don't Retrain, Re-Frame: Kinematic Re-Anchoring as a Geometric Interface for Spatial Generalization of Frozen VLAs
+### 3. Modeling Interaction-Aware Driving Behavior using Graph-Based Representations and Multi-Agent Reinforcement Learning
 
-来源：arXiv Robotics Agents · 发表时间：2026-12-14T18:59:19+00:00
+来源：arXiv Robotics Agents · 发表时间：2026-12-15T18:25:18+00:00
 
-[查看原始来源](<http://arxiv.org/abs/2612.22954v1>) · 证据类型：paper_metadata
+[查看原始来源](<http://arxiv.org/abs/2612.25046v1>) · 证据类型：paper_metadata
 
-### 4. Scaling Native Robot Control in Foundation Models from Pre-Training to Real-Time Deployment
+### 4. Parameter Sharing Reinforcement Learning for Modeling Multi-Agent Driving Behavior in Roundabout Scenarios
 
-来源：arXiv Robotics Agents · 发表时间：2026-12-14T18:58:03+00:00
+来源：arXiv Robotics Agents · 发表时间：2026-12-15T18:16:01+00:00
 
-[查看原始来源](<http://arxiv.org/abs/2612.22941v1>) · 证据类型：paper_metadata
+[查看原始来源](<http://arxiv.org/abs/2612.25028v1>) · 证据类型：paper_metadata
 
-### 5. PRIORA: Integrating Multimodal Reasoning and Learned Action Priors for Generalist Robot Manipulation
+### 5. Hierarchical Policy Learning for Dexterous Manipulation: Status and Future
 
-来源：arXiv Robotics Agents · 发表时间：2026-12-14T18:57:45+00:00
+来源：arXiv Robotics Agents · 发表时间：2026-12-15T18:01:01+00:00
 
-[查看原始来源](<http://arxiv.org/abs/2612.22936v1>) · 证据类型：paper_metadata
+[查看原始来源](<http://arxiv.org/abs/2612.24999v1>) · 证据类型：paper_metadata
 
-### 6. Reins: Agentic Autonomous Driving
+### 6. Weight-Space In-Context Reinforcement Learning
 
-来源：arXiv Robotics Agents · 发表时间：2026-12-14T18:15:58+00:00
+来源：arXiv Robotics Agents · 发表时间：2026-12-15T17:55:45+00:00
 
-[查看原始来源](<http://arxiv.org/abs/2612.22840v1>) · 证据类型：paper_metadata
+[查看原始来源](<http://arxiv.org/abs/2612.24990v1>) · 证据类型：paper_metadata
 
-### 7. Playing to Their Strengths: Matching Task Objectives to Humanoid Motion-Tracker Capabilities
+### 7. Mixed-Dimensional Graph Coordination for Resource-Constrained Ground-Aerial Agricultural Teams
 
-来源：arXiv Robotics Agents · 发表时间：2026-12-14T18:10:43+00:00
+来源：arXiv Robotics Agents · 发表时间：2026-12-15T17:50:48+00:00
 
-[查看原始来源](<http://arxiv.org/abs/2612.22832v1>) · 证据类型：paper_metadata
+[查看原始来源](<http://arxiv.org/abs/2612.24982v1>) · 证据类型：paper_metadata
 
-### 8. Bayesian-RUA: Posterior-Guided Epistemic Control Across Robot-Use Agents
+### 8. RehearseBot: Specification-Grounded Rehearsal in Physical Sandboxes for Agentic Manipulation
 
-来源：arXiv Robotics Agents · 发表时间：2026-12-14T17:51:16+00:00
+来源：arXiv Robotics Agents · 发表时间：2026-12-15T17:29:15+00:00
 
-[查看原始来源](<http://arxiv.org/abs/2612.22791v1>) · 证据类型：paper_metadata
+[查看原始来源](<http://arxiv.org/abs/2612.24939v1>) · 证据类型：paper_metadata
 
-### 9. LinkAgent 1.0: Bridging Continuous Human-Robot Interaction and Long-Horizon Embodied Task Execution
+### 9. HWM-0 Technical Report: Scaling Robot Learning through Unified World Modeling
 
-来源：arXiv Robotics Agents · 发表时间：2026-12-14T17:42:23+00:00
+来源：arXiv Robotics Agents · 发表时间：2026-12-15T17:26:43+00:00
 
-[查看原始来源](<http://arxiv.org/abs/2612.22771v1>) · 证据类型：paper_metadata
+[查看原始来源](<http://arxiv.org/abs/2612.24933v1>) · 证据类型：paper_metadata
 
-### 10. ReWAM: A Unified Framework for Representation-Centric Analysis of World-Action Modeling
+### 10. Camera is All You Need: Teaching VLA Contact-rich Manipulation without Force Sensors
 
-来源：arXiv Robotics Agents · 发表时间：2026-12-14T17:29:26+00:00
+来源：arXiv Robotics Agents · 发表时间：2026-12-15T16:49:49+00:00
 
-[查看原始来源](<http://arxiv.org/abs/2612.22746v1>) · 证据类型：paper_metadata
+[查看原始来源](<http://arxiv.org/abs/2612.24864v1>) · 证据类型：paper_metadata
 
-### 11. MARCS: Multi-Agent Reasoning for CARLA Simulations of Autonomous Driving from the Waymo Open Motion Dataset
+### 11. Mind the Cache: Agentic KV Memory Control for World Action Models
 
-来源：arXiv Robotics Agents · 发表时间：2026-12-14T17:00:15+00:00
+来源：arXiv Robotics Agents · 发表时间：2026-12-15T16:38:47+00:00
 
-[查看原始来源](<http://arxiv.org/abs/2612.22690v1>) · 证据类型：paper_metadata
+[查看原始来源](<http://arxiv.org/abs/2612.24836v1>) · 证据类型：paper_metadata
 
-### 12. ScaleMore: Scaling Object Motion Representations for Robotic Manipulation
+### 12. Smoke Before Fire: Sequential VLA Failure Detection for Timely Robot-Use Agent Intervention
 
-来源：arXiv Robotics Agents · 发表时间：2026-12-14T16:44:34+00:00
+来源：arXiv Robotics Agents · 发表时间：2026-12-15T16:32:40+00:00
 
-[查看原始来源](<http://arxiv.org/abs/2612.22658v1>) · 证据类型：paper_metadata
+[查看原始来源](<http://arxiv.org/abs/2612.24820v1>) · 证据类型：paper_metadata
 
 ## 来源健康状态
 
