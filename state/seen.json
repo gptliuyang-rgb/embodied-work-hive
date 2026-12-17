@@ -4223,9 +4223,249 @@
       "evidence": "official_index",
       "source": "Anthropic Research",
       "first_seen": "2026-12-17"
+    },
+    "http://arxiv.org/abs/2612.27226v1": {
+      "url": "http://arxiv.org/abs/2612.27226v1",
+      "title": "MOSAIC: Benchmarking Late-Bound Robotic Manipulation",
+      "published": "2026-12-16T18:59:31+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-18"
+    },
+    "http://arxiv.org/abs/2612.27082v1": {
+      "url": "http://arxiv.org/abs/2612.27082v1",
+      "title": "Act to See: Evolving Articulated Memory for Vision-Language Manipulation",
+      "published": "2026-12-16T18:03:34+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-18"
+    },
+    "http://arxiv.org/abs/2612.27056v1": {
+      "url": "http://arxiv.org/abs/2612.27056v1",
+      "title": "Safety Handshakes: Bidirectional Assurances for Hierarchical Embodied Systems",
+      "published": "2026-12-16T17:50:44+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-18"
+    },
+    "http://arxiv.org/abs/2612.26945v1": {
+      "url": "http://arxiv.org/abs/2612.26945v1",
+      "title": "MonoCatch: Learning to Intercept and Secure Thrown Objects with a Dexterous Hand",
+      "published": "2026-12-16T16:50:35+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-18"
+    },
+    "http://arxiv.org/abs/2612.26920v1": {
+      "url": "http://arxiv.org/abs/2612.26920v1",
+      "title": "TrustIntervene: Certified Interventions via World Modeling for Real-Robot Agentic Reinforcement Learning",
+      "published": "2026-12-16T16:40:32+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-18"
+    },
+    "http://arxiv.org/abs/2612.26902v1": {
+      "url": "http://arxiv.org/abs/2612.26902v1",
+      "title": "StreamRUA: Full-Duplex Streaming Robot-Use Agents",
+      "published": "2026-12-16T16:29:44+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-18"
+    },
+    "http://arxiv.org/abs/2612.26895v1": {
+      "url": "http://arxiv.org/abs/2612.26895v1",
+      "title": "Constrained Multi-Agent Reinforcement Learning for Airborne Separation Assurance in Free Flight",
+      "published": "2026-12-16T16:25:22+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-18"
+    },
+    "http://arxiv.org/abs/2612.26856v1": {
+      "url": "http://arxiv.org/abs/2612.26856v1",
+      "title": "GigaBrain-R0: Recursive Self-Improvement-Empowered Online RL for Precise Robotic Manipulation",
+      "published": "2026-12-16T15:58:17+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-18"
+    },
+    "http://arxiv.org/abs/2612.26777v1": {
+      "url": "http://arxiv.org/abs/2612.26777v1",
+      "title": "CommunityWeaver: Hierarchical Generation of Connected Indoor-Outdoor Communities for Embodied AI",
+      "published": "2026-12-16T15:24:48+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-18"
+    },
+    "http://arxiv.org/abs/2612.26742v1": {
+      "url": "http://arxiv.org/abs/2612.26742v1",
+      "title": "Can Astra Guide a VLA to Solve RoboMME? A Self-Evolving Harness for Memory-Dependent Manipulation",
+      "published": "2026-12-16T15:09:25+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-18"
+    },
+    "http://arxiv.org/abs/2612.26675v1": {
+      "url": "http://arxiv.org/abs/2612.26675v1",
+      "title": "Leaping Beyond the Teacher via Reinforced On-Policy Distillation for Robotic Manipulation",
+      "published": "2026-12-16T14:39:22+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-18"
+    },
+    "http://arxiv.org/abs/2612.26639v1": {
+      "url": "http://arxiv.org/abs/2612.26639v1",
+      "title": "Explicit Intelligence: Scaling Real-Time and Closed-Loop Code-as-Policies for Robot Deployments",
+      "published": "2026-12-16T14:23:05+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-18"
+    },
+    "http://arxiv.org/abs/2612.26488v1": {
+      "url": "http://arxiv.org/abs/2612.26488v1",
+      "title": "CoLa-WAM: Learning Compact Task-Aware Latents for Real-Time World Action Models",
+      "published": "2026-12-16T12:37:47+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-18"
+    },
+    "http://arxiv.org/abs/2612.26459v1": {
+      "url": "http://arxiv.org/abs/2612.26459v1",
+      "title": "Kernel-Guided Optimal Transport for Visual Token Compression in Vision-Language-Action Policies",
+      "published": "2026-12-16T12:17:20+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-18"
+    },
+    "http://arxiv.org/abs/2612.26417v1": {
+      "url": "http://arxiv.org/abs/2612.26417v1",
+      "title": "XR-Harness: Unified Embodiment Primitives for Physical Foundation Models",
+      "published": "2026-12-16T11:46:28+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-18"
+    },
+    "http://arxiv.org/abs/2612.26338v1": {
+      "url": "http://arxiv.org/abs/2612.26338v1",
+      "title": "Fast Monitor, Slow Agent: Learning Phase-Aware Monitors for Robot Code Policies via Dynamically Stratified GRPO",
+      "published": "2026-12-16T10:46:32+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-18"
+    },
+    "http://arxiv.org/abs/2612.26252v1": {
+      "url": "http://arxiv.org/abs/2612.26252v1",
+      "title": "RoboRookie: Benchmarking Embodied Manipulation in Realistic Hidden-State Search Tasks",
+      "published": "2026-12-16T09:52:50+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-18"
+    },
+    "http://arxiv.org/abs/2612.26246v1": {
+      "url": "http://arxiv.org/abs/2612.26246v1",
+      "title": "HOI2ROI: Toward Reliable Indoor Humanoid Loco-Manipulation from Generated Human-Object Interaction",
+      "published": "2026-12-16T09:50:39+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-18"
+    },
+    "http://arxiv.org/abs/2612.26116v1": {
+      "url": "http://arxiv.org/abs/2612.26116v1",
+      "title": "From Theory to Flight: Learning-Based Deep and Decentralized Multi-UAS Coverage",
+      "published": "2026-12-16T08:09:49+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-18"
+    },
+    "http://arxiv.org/abs/2612.26114v1": {
+      "url": "http://arxiv.org/abs/2612.26114v1",
+      "title": "Narcissus: Any-Video, Any-Robot Real-to-Sim for Sim-to-Real Agent Evolution",
+      "published": "2026-12-16T08:09:37+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-18"
+    },
+    "http://arxiv.org/abs/2612.26057v1": {
+      "url": "http://arxiv.org/abs/2612.26057v1",
+      "title": "Extending Behavior Foundation Models for Interaction-Aware Humanoid Control",
+      "published": "2026-12-16T07:30:06+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-18"
+    },
+    "http://arxiv.org/abs/2612.25986v1": {
+      "url": "http://arxiv.org/abs/2612.25986v1",
+      "title": "EffectVLA: Grounding Action Representations through Effect Prediction",
+      "published": "2026-12-16T06:26:45+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-18"
+    },
+    "http://arxiv.org/abs/2612.25982v1": {
+      "url": "http://arxiv.org/abs/2612.25982v1",
+      "title": "DextraVerse: A Unified Platform for Tactile-Rich Bimanual Dexterous Manipulation",
+      "published": "2026-12-16T06:25:52+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-18"
+    },
+    "http://arxiv.org/abs/2612.25949v1": {
+      "url": "http://arxiv.org/abs/2612.25949v1",
+      "title": "Demonstration-Free VLA Adaptation by Inferring Actions from Task-Agnostic Probing",
+      "published": "2026-12-16T05:52:45+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-18"
+    },
+    "http://arxiv.org/abs/2612.25945v1": {
+      "url": "http://arxiv.org/abs/2612.25945v1",
+      "title": "LIBERO-Belt: Benchmarking Vision-Language-Action Models When the World Keeps Moving",
+      "published": "2026-12-16T05:50:11+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-18"
+    },
+    "http://arxiv.org/abs/2612.25847v1": {
+      "url": "http://arxiv.org/abs/2612.25847v1",
+      "title": "3DSceneBench: Can Coding Agents Build Functional and Versatile 3D Worlds?",
+      "published": "2026-12-16T03:59:56+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-18"
+    },
+    "http://arxiv.org/abs/2612.25825v1": {
+      "url": "http://arxiv.org/abs/2612.25825v1",
+      "title": "Rethinking High-Fidelity View Synthesis: Simple Homography Augmentation for Viewpoint-Robust VLAs",
+      "published": "2026-12-16T03:34:07+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-18"
+    },
+    "http://arxiv.org/abs/2612.25795v1": {
+      "url": "http://arxiv.org/abs/2612.25795v1",
+      "title": "RAMP: Risk-Aware Memory-Guided Planning for Embodied Agents",
+      "published": "2026-12-16T03:00:19+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-18"
+    },
+    "http://arxiv.org/abs/2612.25782v1": {
+      "url": "http://arxiv.org/abs/2612.25782v1",
+      "title": "Where Does Cluttered Manipulation Stand? A Six-Paradigm SOTA Audit on FetchBench++",
+      "published": "2026-12-16T02:48:10+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-18"
+    },
+    "http://arxiv.org/abs/2612.25745v1": {
+      "url": "http://arxiv.org/abs/2612.25745v1",
+      "title": "Web-VLA: Pretraining Generalist Vision-Language-Action Models on In-the-Wild Internet Videos",
+      "published": "2026-12-16T02:02:16+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-18"
     }
   },
   "initialized": true,
   "baseline_day": "2026-11-18",
-  "last_run": "2026-12-17T05:41:44.304499+08:00"
+  "last_run": "2026-12-18T02:24:30.935113+08:00"
 }
