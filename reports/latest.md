@@ -1,4 +1,4 @@
-# 具身智能技术雷达 · 2026-12-18
+# 具身智能技术雷达 · 2026-12-19
 
 时区：Asia/Shanghai。以下为公开来源线索，所有技术结论均需阅读原文确认。
 
@@ -10,77 +10,77 @@
 
 ## 来源线索
 
-### 1. MOSAIC: Benchmarking Late-Bound Robotic Manipulation
+### 1. WAMology: What Matters in World Action Modeling
 
-来源：arXiv Robotics Agents · 发表时间：2026-12-16T18:59:31+00:00
+来源：arXiv Robotics Agents · 发表时间：2026-12-17T18:47:30+00:00
 
-[查看原始来源](<http://arxiv.org/abs/2612.27226v1>) · 证据类型：paper_metadata
+[查看原始来源](<http://arxiv.org/abs/2612.29375v1>) · 证据类型：paper_metadata
 
-### 2. Act to See: Evolving Articulated Memory for Vision-Language Manipulation
+### 2. EgoCraft: A Recipe for Turning Human Experience into Robot Skills
 
-来源：arXiv Robotics Agents · 发表时间：2026-12-16T18:03:34+00:00
+来源：arXiv Robotics Agents · 发表时间：2026-12-17T18:38:59+00:00
 
-[查看原始来源](<http://arxiv.org/abs/2612.27082v1>) · 证据类型：paper_metadata
+[查看原始来源](<http://arxiv.org/abs/2612.29351v1>) · 证据类型：paper_metadata
 
-### 3. Safety Handshakes: Bidirectional Assurances for Hierarchical Embodied Systems
+### 3. SwiftWAM: Rolling Multi-Horizon Latent World-Action Models from Scratch for Real-Time Manipulation
 
-来源：arXiv Robotics Agents · 发表时间：2026-12-16T17:50:44+00:00
+来源：arXiv Robotics Agents · 发表时间：2026-12-17T18:34:37+00:00
 
-[查看原始来源](<http://arxiv.org/abs/2612.27056v1>) · 证据类型：paper_metadata
+[查看原始来源](<http://arxiv.org/abs/2612.29342v1>) · 证据类型：paper_metadata
 
-### 4. MonoCatch: Learning to Intercept and Secure Thrown Objects with a Dexterous Hand
+### 4. Executable contracts and version selection govern capability retention in artificial intelligence agents
 
-来源：arXiv Robotics Agents · 发表时间：2026-12-16T16:50:35+00:00
+来源：arXiv Robotics Agents · 发表时间：2026-12-17T18:11:38+00:00
 
-[查看原始来源](<http://arxiv.org/abs/2612.26945v1>) · 证据类型：paper_metadata
+[查看原始来源](<http://arxiv.org/abs/2612.29296v1>) · 证据类型：paper_metadata
 
-### 5. TrustIntervene: Certified Interventions via World Modeling for Real-Robot Agentic Reinforcement Learning
+### 5. MA-BPTT: Scaling Multi-Agent Reinforcement Learning with Differentiable World Models
 
-来源：arXiv Robotics Agents · 发表时间：2026-12-16T16:40:32+00:00
+来源：arXiv Robotics Agents · 发表时间：2026-12-17T17:57:48+00:00
 
-[查看原始来源](<http://arxiv.org/abs/2612.26920v1>) · 证据类型：paper_metadata
+[查看原始来源](<http://arxiv.org/abs/2612.29267v1>) · 证据类型：paper_metadata
 
-### 6. StreamRUA: Full-Duplex Streaming Robot-Use Agents
+### 6. Tail2Drive: A Collaborative Benchmark for Long-Tail Driving
 
-来源：arXiv Robotics Agents · 发表时间：2026-12-16T16:29:44+00:00
+来源：arXiv Robotics Agents · 发表时间：2026-12-17T17:27:37+00:00
 
-[查看原始来源](<http://arxiv.org/abs/2612.26902v1>) · 证据类型：paper_metadata
+[查看原始来源](<http://arxiv.org/abs/2612.29206v1>) · 证据类型：paper_metadata
 
-### 7. Constrained Multi-Agent Reinforcement Learning for Airborne Separation Assurance in Free Flight
+### 7. DualWM: Feature-Space Planning and Video Generation from a Single Diffusion Network
 
-来源：arXiv Robotics Agents · 发表时间：2026-12-16T16:25:22+00:00
+来源：arXiv Robotics Agents · 发表时间：2026-12-17T17:21:22+00:00
 
-[查看原始来源](<http://arxiv.org/abs/2612.26895v1>) · 证据类型：paper_metadata
+[查看原始来源](<http://arxiv.org/abs/2612.29191v1>) · 证据类型：paper_metadata
 
-### 8. GigaBrain-R0: Recursive Self-Improvement-Empowered Online RL for Precise Robotic Manipulation
+### 8. EMCoP: Efficient Multi-Task Cooperative Perception
 
-来源：arXiv Robotics Agents · 发表时间：2026-12-16T15:58:17+00:00
+来源：arXiv Robotics Agents · 发表时间：2026-12-17T17:01:25+00:00
 
-[查看原始来源](<http://arxiv.org/abs/2612.26856v1>) · 证据类型：paper_metadata
+[查看原始来源](<http://arxiv.org/abs/2612.29142v1>) · 证据类型：paper_metadata
 
-### 9. CommunityWeaver: Hierarchical Generation of Connected Indoor-Outdoor Communities for Embodied AI
+### 9. HERON-WorldRUA-Preview: Agentic Robots That Understand Their World Instead of Memorizing Tasks
 
-来源：arXiv Robotics Agents · 发表时间：2026-12-16T15:24:48+00:00
+来源：arXiv Robotics Agents · 发表时间：2026-12-17T16:39:39+00:00
 
-[查看原始来源](<http://arxiv.org/abs/2612.26777v1>) · 证据类型：paper_metadata
+[查看原始来源](<http://arxiv.org/abs/2612.29099v1>) · 证据类型：paper_metadata
 
-### 10. Can Astra Guide a VLA to Solve RoboMME? A Self-Evolving Harness for Memory-Dependent Manipulation
+### 10. PEAR-Go: Learning to Use Robots Efficiently
 
-来源：arXiv Robotics Agents · 发表时间：2026-12-16T15:09:25+00:00
+来源：arXiv Robotics Agents · 发表时间：2026-12-17T16:26:37+00:00
 
-[查看原始来源](<http://arxiv.org/abs/2612.26742v1>) · 证据类型：paper_metadata
+[查看原始来源](<http://arxiv.org/abs/2612.29072v1>) · 证据类型：paper_metadata
 
-### 11. Leaping Beyond the Teacher via Reinforced On-Policy Distillation for Robotic Manipulation
+### 11. DirectAct: Action Experts Can Just Predict the Action Chunk without Denoising
 
-来源：arXiv Robotics Agents · 发表时间：2026-12-16T14:39:22+00:00
+来源：arXiv Robotics Agents · 发表时间：2026-12-17T16:11:43+00:00
 
-[查看原始来源](<http://arxiv.org/abs/2612.26675v1>) · 证据类型：paper_metadata
+[查看原始来源](<http://arxiv.org/abs/2612.29037v1>) · 证据类型：paper_metadata
 
-### 12. Explicit Intelligence: Scaling Real-Time and Closed-Loop Code-as-Policies for Robot Deployments
+### 12. Pelican-Sim 2.0: A Unified World Model Simulator for Open-World Embodied Interaction
 
-来源：arXiv Robotics Agents · 发表时间：2026-12-16T14:23:05+00:00
+来源：arXiv Robotics Agents · 发表时间：2026-12-17T15:52:42+00:00
 
-[查看原始来源](<http://arxiv.org/abs/2612.26639v1>) · 证据类型：paper_metadata
+[查看原始来源](<http://arxiv.org/abs/2612.28983v1>) · 证据类型：paper_metadata
 
 ## 来源健康状态
 

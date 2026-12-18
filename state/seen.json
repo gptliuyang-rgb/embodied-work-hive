@@ -4463,9 +4463,249 @@
       "evidence": "paper_metadata",
       "source": "arXiv Robotics Agents",
       "first_seen": "2026-12-18"
+    },
+    "http://arxiv.org/abs/2612.29375v1": {
+      "url": "http://arxiv.org/abs/2612.29375v1",
+      "title": "WAMology: What Matters in World Action Modeling",
+      "published": "2026-12-17T18:47:30+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-19"
+    },
+    "http://arxiv.org/abs/2612.29351v1": {
+      "url": "http://arxiv.org/abs/2612.29351v1",
+      "title": "EgoCraft: A Recipe for Turning Human Experience into Robot Skills",
+      "published": "2026-12-17T18:38:59+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-19"
+    },
+    "http://arxiv.org/abs/2612.29342v1": {
+      "url": "http://arxiv.org/abs/2612.29342v1",
+      "title": "SwiftWAM: Rolling Multi-Horizon Latent World-Action Models from Scratch for Real-Time Manipulation",
+      "published": "2026-12-17T18:34:37+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-19"
+    },
+    "http://arxiv.org/abs/2612.29296v1": {
+      "url": "http://arxiv.org/abs/2612.29296v1",
+      "title": "Executable contracts and version selection govern capability retention in artificial intelligence agents",
+      "published": "2026-12-17T18:11:38+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-19"
+    },
+    "http://arxiv.org/abs/2612.29267v1": {
+      "url": "http://arxiv.org/abs/2612.29267v1",
+      "title": "MA-BPTT: Scaling Multi-Agent Reinforcement Learning with Differentiable World Models",
+      "published": "2026-12-17T17:57:48+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-19"
+    },
+    "http://arxiv.org/abs/2612.29206v1": {
+      "url": "http://arxiv.org/abs/2612.29206v1",
+      "title": "Tail2Drive: A Collaborative Benchmark for Long-Tail Driving",
+      "published": "2026-12-17T17:27:37+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-19"
+    },
+    "http://arxiv.org/abs/2612.29191v1": {
+      "url": "http://arxiv.org/abs/2612.29191v1",
+      "title": "DualWM: Feature-Space Planning and Video Generation from a Single Diffusion Network",
+      "published": "2026-12-17T17:21:22+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-19"
+    },
+    "http://arxiv.org/abs/2612.29142v1": {
+      "url": "http://arxiv.org/abs/2612.29142v1",
+      "title": "EMCoP: Efficient Multi-Task Cooperative Perception",
+      "published": "2026-12-17T17:01:25+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-19"
+    },
+    "http://arxiv.org/abs/2612.29099v1": {
+      "url": "http://arxiv.org/abs/2612.29099v1",
+      "title": "HERON-WorldRUA-Preview: Agentic Robots That Understand Their World Instead of Memorizing Tasks",
+      "published": "2026-12-17T16:39:39+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-19"
+    },
+    "http://arxiv.org/abs/2612.29072v1": {
+      "url": "http://arxiv.org/abs/2612.29072v1",
+      "title": "PEAR-Go: Learning to Use Robots Efficiently",
+      "published": "2026-12-17T16:26:37+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-19"
+    },
+    "http://arxiv.org/abs/2612.29037v1": {
+      "url": "http://arxiv.org/abs/2612.29037v1",
+      "title": "DirectAct: Action Experts Can Just Predict the Action Chunk without Denoising",
+      "published": "2026-12-17T16:11:43+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-19"
+    },
+    "http://arxiv.org/abs/2612.28983v1": {
+      "url": "http://arxiv.org/abs/2612.28983v1",
+      "title": "Pelican-Sim 2.0: A Unified World Model Simulator for Open-World Embodied Interaction",
+      "published": "2026-12-17T15:52:42+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-19"
+    },
+    "http://arxiv.org/abs/2612.28978v1": {
+      "url": "http://arxiv.org/abs/2612.28978v1",
+      "title": "ForceLab: A Benchmark for Exploring Force Integration in Contact-Rich Manipulation",
+      "published": "2026-12-17T15:51:15+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-19"
+    },
+    "http://arxiv.org/abs/2612.28879v1": {
+      "url": "http://arxiv.org/abs/2612.28879v1",
+      "title": "Native-RUA: Learning to Use Robots Beyond Action Policies",
+      "published": "2026-12-17T15:07:48+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-19"
+    },
+    "http://arxiv.org/abs/2612.28817v1": {
+      "url": "http://arxiv.org/abs/2612.28817v1",
+      "title": "ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments",
+      "published": "2026-12-17T14:40:56+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-19"
+    },
+    "http://arxiv.org/abs/2612.28667v1": {
+      "url": "http://arxiv.org/abs/2612.28667v1",
+      "title": "SOFT-VLA: Vision-Language-Action Policy for Proprioception-free Soft Robot Control and Continual Manipulation",
+      "published": "2026-12-17T13:33:01+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-19"
+    },
+    "http://arxiv.org/abs/2612.28663v1": {
+      "url": "http://arxiv.org/abs/2612.28663v1",
+      "title": "On-the-fly Knowledge Distillation of Vision Foundation Models on Ultra-low-power MCUs",
+      "published": "2026-12-17T13:31:10+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-19"
+    },
+    "http://arxiv.org/abs/2612.28606v1": {
+      "url": "http://arxiv.org/abs/2612.28606v1",
+      "title": "Graph2Act-VLA: Enhancing Long-Horizon Manipulation with Object-Centric Graph Representations of Stage Goals",
+      "published": "2026-12-17T13:07:21+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-19"
+    },
+    "http://arxiv.org/abs/2612.28604v1": {
+      "url": "http://arxiv.org/abs/2612.28604v1",
+      "title": "Agent-Centric Scene Initialization and Future-Replacement Policy Optimization for Realistic Traffic Simulation",
+      "published": "2026-12-17T13:06:29+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-19"
+    },
+    "http://arxiv.org/abs/2612.28459v1": {
+      "url": "http://arxiv.org/abs/2612.28459v1",
+      "title": "One Space, Dynamically Many Detectors: OOD and Few-Shot Detection of Adversarial Inputs to VLA Policies, Toward Self-Evolving Robot Defenses",
+      "published": "2026-12-17T11:57:42+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-19"
+    },
+    "http://arxiv.org/abs/2612.28344v1": {
+      "url": "http://arxiv.org/abs/2612.28344v1",
+      "title": "GrimoDex: How Far Can Robot-Use Agents Reach in Cross-Embodiment Dexterous Manipulation?",
+      "published": "2026-12-17T10:24:57+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-19"
+    },
+    "http://arxiv.org/abs/2612.28275v1": {
+      "url": "http://arxiv.org/abs/2612.28275v1",
+      "title": "SuperServo: How Can Precise System 0 Empower System 2 for Robotics?",
+      "published": "2026-12-17T09:45:24+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-19"
+    },
+    "http://arxiv.org/abs/2612.28265v1": {
+      "url": "http://arxiv.org/abs/2612.28265v1",
+      "title": "Act, Observe, Evolve: Dynamics-Grounded Real2Sim2Real for Adaptive Deformable Manipulation",
+      "published": "2026-12-17T09:37:29+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-19"
+    },
+    "http://arxiv.org/abs/2612.28180v1": {
+      "url": "http://arxiv.org/abs/2612.28180v1",
+      "title": "IMA-XR: A Modular Architecture for Lifelong-Learning Motion Agents in XR",
+      "published": "2026-12-17T08:33:58+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-19"
+    },
+    "http://arxiv.org/abs/2612.28129v1": {
+      "url": "http://arxiv.org/abs/2612.28129v1",
+      "title": "Stop Going Back and Forth: Closed-Loop Global Spatial Memory for Lifelong Object Navigation",
+      "published": "2026-12-17T08:00:48+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-19"
+    },
+    "http://arxiv.org/abs/2612.28003v1": {
+      "url": "http://arxiv.org/abs/2612.28003v1",
+      "title": "KART: Key-Value Adapter for Rig Transfer to Generalize a Driving VLA Across Vehicle Platforms",
+      "published": "2026-12-17T06:21:37+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-19"
+    },
+    "http://arxiv.org/abs/2612.27906v1": {
+      "url": "http://arxiv.org/abs/2612.27906v1",
+      "title": "STaR: Learning Radar Semantic Occupancy with Spatially Grounded Temporal Aggregation",
+      "published": "2026-12-17T04:56:35+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-19"
+    },
+    "http://arxiv.org/abs/2612.27881v1": {
+      "url": "http://arxiv.org/abs/2612.27881v1",
+      "title": "AutoGGO: LLM-Driven Auto Discovery of Guidance Graph for Lifelong Multi-Agent Path Finding",
+      "published": "2026-12-17T04:23:39+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-19"
+    },
+    "http://arxiv.org/abs/2612.27871v1": {
+      "url": "http://arxiv.org/abs/2612.27871v1",
+      "title": "Outcome or Process? Rethinking Supervision for Flow-Matching VLA Policies",
+      "published": "2026-12-17T04:11:31+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-19"
+    },
+    "http://arxiv.org/abs/2612.27860v1": {
+      "url": "http://arxiv.org/abs/2612.27860v1",
+      "title": "Lessons, Not Gradients: Experience-Driven Learning for Robotic Agents",
+      "published": "2026-12-17T03:59:05+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-19"
     }
   },
   "initialized": true,
   "baseline_day": "2026-11-18",
-  "last_run": "2026-12-18T02:24:30.935113+08:00"
+  "last_run": "2026-12-19T02:06:08.498661+08:00"
 }
