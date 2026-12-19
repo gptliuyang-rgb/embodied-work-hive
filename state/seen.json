@@ -4703,9 +4703,17 @@
       "evidence": "paper_metadata",
       "source": "arXiv Robotics Agents",
       "first_seen": "2026-12-19"
+    },
+    "https://openai.com/index/human-oversight-of-ai-research": {
+      "url": "https://openai.com/index/human-oversight-of-ai-research",
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "published": "2026-12-18T11:30:00+00:00",
+      "evidence": "official_feed",
+      "source": "OpenAI",
+      "first_seen": "2026-12-20"
     }
   },
   "initialized": true,
   "baseline_day": "2026-11-18",
-  "last_run": "2026-12-19T02:06:08.498661+08:00"
+  "last_run": "2026-12-20T01:36:02.689599+08:00"
 }
