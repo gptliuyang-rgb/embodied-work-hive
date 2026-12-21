@@ -4711,9 +4711,249 @@
       "evidence": "official_feed",
       "source": "OpenAI",
       "first_seen": "2026-12-20"
+    },
+    "http://arxiv.org/abs/2612.31359v1": {
+      "url": "http://arxiv.org/abs/2612.31359v1",
+      "title": "Mimic-Free Humanoid Loco-Manipulation via Agentic Reset Synthesis",
+      "published": "2026-12-18T18:58:48+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-22"
+    },
+    "http://arxiv.org/abs/2612.31345v1": {
+      "url": "http://arxiv.org/abs/2612.31345v1",
+      "title": "AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning",
+      "published": "2026-12-18T18:53:37+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-22"
+    },
+    "http://arxiv.org/abs/2612.31068v1": {
+      "url": "http://arxiv.org/abs/2612.31068v1",
+      "title": "From Episodic to Continual Robot-Use Agents for Long-Horizon Mobile Manipulation",
+      "published": "2026-12-18T16:13:48+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-22"
+    },
+    "http://arxiv.org/abs/2612.31059v1": {
+      "url": "http://arxiv.org/abs/2612.31059v1",
+      "title": "ExecWorld: Sim-Ready World Modeling from Embodied Videos via Task-Execution Feedback",
+      "published": "2026-12-18T16:07:50+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-22"
+    },
+    "http://arxiv.org/abs/2612.30834v1": {
+      "url": "http://arxiv.org/abs/2612.30834v1",
+      "title": "ManiCycle: Closing the Loop on Policy Self-Improvement with Weight Editing",
+      "published": "2026-12-18T14:16:53+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-22"
+    },
+    "http://arxiv.org/abs/2612.30686v1": {
+      "url": "http://arxiv.org/abs/2612.30686v1",
+      "title": "Flow-GRO: A Conditioned-Source Action Head for Flow-Matching Vision-Language-Action Models",
+      "published": "2026-12-18T13:10:36+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-22"
+    },
+    "http://arxiv.org/abs/2612.30655v1": {
+      "url": "http://arxiv.org/abs/2612.30655v1",
+      "title": "AeroDive: Skydive as a Zero-Shot Pilot for Aerial Vision-Language Navigation",
+      "published": "2026-12-18T12:49:18+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-22"
+    },
+    "http://arxiv.org/abs/2612.30630v1": {
+      "url": "http://arxiv.org/abs/2612.30630v1",
+      "title": "Solis: Streaming Unified World Models for Robotic Interaction",
+      "published": "2026-12-18T12:34:38+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-22"
+    },
+    "http://arxiv.org/abs/2612.30565v1": {
+      "url": "http://arxiv.org/abs/2612.30565v1",
+      "title": "NaviWAM: Coupled World-Action Prediction for Embodied Navigation",
+      "published": "2026-12-18T11:46:51+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-22"
+    },
+    "http://arxiv.org/abs/2612.30564v1": {
+      "url": "http://arxiv.org/abs/2612.30564v1",
+      "title": "The Teachable Robot: Tactile process memory and structure transfer expertise via a sense of success",
+      "published": "2026-12-18T11:46:27+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-22"
+    },
+    "http://arxiv.org/abs/2612.30528v1": {
+      "url": "http://arxiv.org/abs/2612.30528v1",
+      "title": "ReCo: Reactivating and Consolidating Skill Engrams for Continual Vision-Language-Action Learning",
+      "published": "2026-12-18T11:16:09+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-22"
+    },
+    "http://arxiv.org/abs/2612.30380v1": {
+      "url": "http://arxiv.org/abs/2612.30380v1",
+      "title": "Executable but Not Composable: Diagnosing Compositional Generalization Failures in Vision-Language-Action Models",
+      "published": "2026-12-18T09:27:55+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-22"
+    },
+    "http://arxiv.org/abs/2612.30328v1": {
+      "url": "http://arxiv.org/abs/2612.30328v1",
+      "title": "Robot Design-and-Use Agent: Towards Autonomous Embodied Morphology-Control Co-Design for Modular Manipulators",
+      "published": "2026-12-18T08:59:17+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-22"
+    },
+    "http://arxiv.org/abs/2612.30298v1": {
+      "url": "http://arxiv.org/abs/2612.30298v1",
+      "title": "Multi-Agent Tsallis Actor-Critic for Autonomous Vehicle Fleet Coordination on Road Graph Networks",
+      "published": "2026-12-18T08:31:23+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-22"
+    },
+    "http://arxiv.org/abs/2612.30283v1": {
+      "url": "http://arxiv.org/abs/2612.30283v1",
+      "title": "CrossMemVLA: Anchor-Event Memory Coupling for Vision-Language-Action Models",
+      "published": "2026-12-18T08:22:02+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-22"
+    },
+    "http://arxiv.org/abs/2612.30271v1": {
+      "url": "http://arxiv.org/abs/2612.30271v1",
+      "title": "CHARM: Benchmarking Capability-to-Harm Generalization in Generalist Robot Policies",
+      "published": "2026-12-18T08:10:15+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-22"
+    },
+    "http://arxiv.org/abs/2612.30218v1": {
+      "url": "http://arxiv.org/abs/2612.30218v1",
+      "title": "Etak: General Embodied Navigation with Evolving Associative Memory and Agentic Harness",
+      "published": "2026-12-18T07:32:18+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-22"
+    },
+    "http://arxiv.org/abs/2612.30215v1": {
+      "url": "http://arxiv.org/abs/2612.30215v1",
+      "title": "WorldWalker: Embodied Navigation as a Subtask for General-Purpose Agents",
+      "published": "2026-12-18T07:31:42+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-22"
+    },
+    "http://arxiv.org/abs/2612.30173v1": {
+      "url": "http://arxiv.org/abs/2612.30173v1",
+      "title": "AstraBrain-Agent: Real-Time Agentic Robotics for Concurrent Human Interaction and Standing Roles",
+      "published": "2026-12-18T07:00:35+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-22"
+    },
+    "http://arxiv.org/abs/2612.30171v1": {
+      "url": "http://arxiv.org/abs/2612.30171v1",
+      "title": "D2AVN: Efficient Direction-Decoupled Audio-Visual Navigation in Multi-Source and Reverberant Soundscapes",
+      "published": "2026-12-18T06:58:56+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-22"
+    },
+    "http://arxiv.org/abs/2612.30158v1": {
+      "url": "http://arxiv.org/abs/2612.30158v1",
+      "title": "Harnessing Frontier Models for Closed-Loop Driving",
+      "published": "2026-12-18T06:47:07+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-22"
+    },
+    "http://arxiv.org/abs/2612.30130v1": {
+      "url": "http://arxiv.org/abs/2612.30130v1",
+      "title": "DexSkydive: Real-Time Computer-Use Agents Steer In-Hand Manipulation through a Curve Dynamics Model",
+      "published": "2026-12-18T06:23:17+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-22"
+    },
+    "http://arxiv.org/abs/2612.30083v1": {
+      "url": "http://arxiv.org/abs/2612.30083v1",
+      "title": "One Advantage, Many Denoising Steps: Credit Assignment in Flow-VLA Reinforcement Learning",
+      "published": "2026-12-18T05:35:32+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-22"
+    },
+    "http://arxiv.org/abs/2612.30082v1": {
+      "url": "http://arxiv.org/abs/2612.30082v1",
+      "title": "RoLT: Robot Learning with Text",
+      "published": "2026-12-18T05:34:48+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-22"
+    },
+    "http://arxiv.org/abs/2612.30051v1": {
+      "url": "http://arxiv.org/abs/2612.30051v1",
+      "title": "LociNav: Pose-Indexed Visual Caching and Retrieval for Iterative Object-Goal Navigation",
+      "published": "2026-12-18T05:15:13+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-22"
+    },
+    "http://arxiv.org/abs/2612.30045v1": {
+      "url": "http://arxiv.org/abs/2612.30045v1",
+      "title": "TacFRS: Plug-in Flow Reversal for High-Frequency Tactile Revision of VLA Models",
+      "published": "2026-12-18T05:00:21+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-22"
+    },
+    "http://arxiv.org/abs/2612.29980v1": {
+      "url": "http://arxiv.org/abs/2612.29980v1",
+      "title": "InterHarness: Agentic Synthesis of Diverse Dexterous Humanoid Loco-Manipulation",
+      "published": "2026-12-18T03:40:57+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-22"
+    },
+    "http://arxiv.org/abs/2612.29957v1": {
+      "url": "http://arxiv.org/abs/2612.29957v1",
+      "title": "Canvas-VLN: From Future Plans to Execution-Grounded Memories for Vision-Language Navigation",
+      "published": "2026-12-18T03:18:37+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-22"
+    },
+    "http://arxiv.org/abs/2612.29910v1": {
+      "url": "http://arxiv.org/abs/2612.29910v1",
+      "title": "EventVLA: Where Actions Meet the World",
+      "published": "2026-12-18T02:35:17+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-22"
+    },
+    "http://arxiv.org/abs/2612.29900v1": {
+      "url": "http://arxiv.org/abs/2612.29900v1",
+      "title": "ViRaD: Learning 4D Radar Semantics from Vision Foundation Model with Geometric Consistency",
+      "published": "2026-12-18T02:26:24+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-22"
     }
   },
   "initialized": true,
   "baseline_day": "2026-11-18",
-  "last_run": "2026-12-21T01:43:06.897269+08:00"
+  "last_run": "2026-12-22T05:39:19.704325+08:00"
 }
