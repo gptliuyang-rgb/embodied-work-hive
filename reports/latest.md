@@ -1,4 +1,4 @@
-# 具身智能技术雷达 · 2026-12-22
+# 具身智能技术雷达 · 2026-12-23
 
 时区：Asia/Shanghai。以下为公开来源线索，所有技术结论均需阅读原文确认。
 
@@ -10,77 +10,77 @@
 
 ## 来源线索
 
-### 1. Mimic-Free Humanoid Loco-Manipulation via Agentic Reset Synthesis
+### 1. Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots
 
-来源：arXiv Robotics Agents · 发表时间：2026-12-18T18:58:48+00:00
+来源：arXiv Robotics Agents · 发表时间：2026-12-21T18:59:02+00:00
 
-[查看原始来源](<http://arxiv.org/abs/2612.31359v1>) · 证据类型：paper_metadata
+[查看原始来源](<http://arxiv.org/abs/2612.35514v1>) · 证据类型：paper_metadata
 
-### 2. AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning
+### 2. Driving-LRM: 4D Large Reconstruction Model for Driving Scenes
 
-来源：arXiv Robotics Agents · 发表时间：2026-12-18T18:53:37+00:00
+来源：arXiv Robotics Agents · 发表时间：2026-12-21T18:59:01+00:00
 
-[查看原始来源](<http://arxiv.org/abs/2612.31345v1>) · 证据类型：paper_metadata
+[查看原始来源](<http://arxiv.org/abs/2612.35513v1>) · 证据类型：paper_metadata
 
-### 3. From Episodic to Continual Robot-Use Agents for Long-Horizon Mobile Manipulation
+### 3. DexWLA: Scaling Embodied Foundation Models for Agentic Dexterous Manipulation
 
-来源：arXiv Robotics Agents · 发表时间：2026-12-18T16:13:48+00:00
+来源：arXiv Robotics Agents · 发表时间：2026-12-21T18:44:21+00:00
 
-[查看原始来源](<http://arxiv.org/abs/2612.31068v1>) · 证据类型：paper_metadata
+[查看原始来源](<http://arxiv.org/abs/2612.35449v1>) · 证据类型：paper_metadata
 
-### 4. ExecWorld: Sim-Ready World Modeling from Embodied Videos via Task-Execution Feedback
+### 4. RoboVIF: Do Robots Follow What They Are Shown?
 
-来源：arXiv Robotics Agents · 发表时间：2026-12-18T16:07:50+00:00
+来源：arXiv Robotics Agents · 发表时间：2026-12-21T17:58:04+00:00
 
-[查看原始来源](<http://arxiv.org/abs/2612.31059v1>) · 证据类型：paper_metadata
+[查看原始来源](<http://arxiv.org/abs/2612.35352v1>) · 证据类型：paper_metadata
 
-### 5. ManiCycle: Closing the Loop on Policy Self-Improvement with Weight Editing
+### 5. Project MoMaInf: Towards Scaling and Standardizing Sandbox Infrastructure for Embodied Agents
 
-来源：arXiv Robotics Agents · 发表时间：2026-12-18T14:16:53+00:00
+来源：arXiv Robotics Agents · 发表时间：2026-12-21T17:56:03+00:00
 
-[查看原始来源](<http://arxiv.org/abs/2612.30834v1>) · 证据类型：paper_metadata
+[查看原始来源](<http://arxiv.org/abs/2612.35350v1>) · 证据类型：paper_metadata
 
-### 6. Flow-GRO: A Conditioned-Source Action Head for Flow-Matching Vision-Language-Action Models
+### 6. From AI/machine learning to governed action: a datadriven microservice-based architecture for cognitive agentic digital twins
 
-来源：arXiv Robotics Agents · 发表时间：2026-12-18T13:10:36+00:00
+来源：arXiv Robotics Agents · 发表时间：2026-12-21T17:54:07+00:00
 
-[查看原始来源](<http://arxiv.org/abs/2612.30686v1>) · 证据类型：paper_metadata
+[查看原始来源](<http://arxiv.org/abs/2612.35342v1>) · 证据类型：paper_metadata
 
-### 7. AeroDive: Skydive as a Zero-Shot Pilot for Aerial Vision-Language Navigation
+### 7. Autonomous Agentic Learning of Manipulation Skills from a Single Teleoperation Demonstration
 
-来源：arXiv Robotics Agents · 发表时间：2026-12-18T12:49:18+00:00
+来源：arXiv Robotics Agents · 发表时间：2026-12-21T17:25:56+00:00
 
-[查看原始来源](<http://arxiv.org/abs/2612.30655v1>) · 证据类型：paper_metadata
+[查看原始来源](<http://arxiv.org/abs/2612.35284v1>) · 证据类型：paper_metadata
 
-### 8. Solis: Streaming Unified World Models for Robotic Interaction
+### 8. RoboNemesis: Active Testing of Agentic Robotics
 
-来源：arXiv Robotics Agents · 发表时间：2026-12-18T12:34:38+00:00
+来源：arXiv Robotics Agents · 发表时间：2026-12-21T17:17:53+00:00
 
-[查看原始来源](<http://arxiv.org/abs/2612.30630v1>) · 证据类型：paper_metadata
+[查看原始来源](<http://arxiv.org/abs/2612.35259v1>) · 证据类型：paper_metadata
 
-### 9. NaviWAM: Coupled World-Action Prediction for Embodied Navigation
+### 9. CPAR: Current-Anchored Future Prediction with Progressive Action Refinement for World Action Models
 
-来源：arXiv Robotics Agents · 发表时间：2026-12-18T11:46:51+00:00
+来源：arXiv Robotics Agents · 发表时间：2026-12-21T17:09:16+00:00
 
-[查看原始来源](<http://arxiv.org/abs/2612.30565v1>) · 证据类型：paper_metadata
+[查看原始来源](<http://arxiv.org/abs/2612.35237v1>) · 证据类型：paper_metadata
 
-### 10. The Teachable Robot: Tactile process memory and structure transfer expertise via a sense of success
+### 10. Keep Moving, Robot
 
-来源：arXiv Robotics Agents · 发表时间：2026-12-18T11:46:27+00:00
+来源：arXiv Robotics Agents · 发表时间：2026-12-21T17:07:21+00:00
 
-[查看原始来源](<http://arxiv.org/abs/2612.30564v1>) · 证据类型：paper_metadata
+[查看原始来源](<http://arxiv.org/abs/2612.35234v1>) · 证据类型：paper_metadata
 
-### 11. ReCo: Reactivating and Consolidating Skill Engrams for Continual Vision-Language-Action Learning
+### 11. Embodied Agents of Chaos: Characterizing Interaction Vulnerabilities in Foundation-Model-Driven Robots through Situated Red Teaming
 
-来源：arXiv Robotics Agents · 发表时间：2026-12-18T11:16:09+00:00
+来源：arXiv Robotics Agents · 发表时间：2026-12-21T16:59:23+00:00
 
-[查看原始来源](<http://arxiv.org/abs/2612.30528v1>) · 证据类型：paper_metadata
+[查看原始来源](<http://arxiv.org/abs/2612.35217v1>) · 证据类型：paper_metadata
 
-### 12. Executable but Not Composable: Diagnosing Compositional Generalization Failures in Vision-Language-Action Models
+### 12. HoloAgent-1 Technical Report
 
-来源：arXiv Robotics Agents · 发表时间：2026-12-18T09:27:55+00:00
+来源：arXiv Robotics Agents · 发表时间：2026-12-21T16:55:55+00:00
 
-[查看原始来源](<http://arxiv.org/abs/2612.30380v1>) · 证据类型：paper_metadata
+[查看原始来源](<http://arxiv.org/abs/2612.35204v1>) · 证据类型：paper_metadata
 
 ## 来源健康状态
 

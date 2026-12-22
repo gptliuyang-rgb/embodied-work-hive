@@ -4951,9 +4951,249 @@
       "evidence": "paper_metadata",
       "source": "arXiv Robotics Agents",
       "first_seen": "2026-12-22"
+    },
+    "http://arxiv.org/abs/2612.35514v1": {
+      "url": "http://arxiv.org/abs/2612.35514v1",
+      "title": "Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots",
+      "published": "2026-12-21T18:59:02+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-23"
+    },
+    "http://arxiv.org/abs/2612.35513v1": {
+      "url": "http://arxiv.org/abs/2612.35513v1",
+      "title": "Driving-LRM: 4D Large Reconstruction Model for Driving Scenes",
+      "published": "2026-12-21T18:59:01+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-23"
+    },
+    "http://arxiv.org/abs/2612.35449v1": {
+      "url": "http://arxiv.org/abs/2612.35449v1",
+      "title": "DexWLA: Scaling Embodied Foundation Models for Agentic Dexterous Manipulation",
+      "published": "2026-12-21T18:44:21+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-23"
+    },
+    "http://arxiv.org/abs/2612.35352v1": {
+      "url": "http://arxiv.org/abs/2612.35352v1",
+      "title": "RoboVIF: Do Robots Follow What They Are Shown?",
+      "published": "2026-12-21T17:58:04+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-23"
+    },
+    "http://arxiv.org/abs/2612.35350v1": {
+      "url": "http://arxiv.org/abs/2612.35350v1",
+      "title": "Project MoMaInf: Towards Scaling and Standardizing Sandbox Infrastructure for Embodied Agents",
+      "published": "2026-12-21T17:56:03+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-23"
+    },
+    "http://arxiv.org/abs/2612.35342v1": {
+      "url": "http://arxiv.org/abs/2612.35342v1",
+      "title": "From AI/machine learning to governed action: a datadriven microservice-based architecture for cognitive agentic digital twins",
+      "published": "2026-12-21T17:54:07+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-23"
+    },
+    "http://arxiv.org/abs/2612.35284v1": {
+      "url": "http://arxiv.org/abs/2612.35284v1",
+      "title": "Autonomous Agentic Learning of Manipulation Skills from a Single Teleoperation Demonstration",
+      "published": "2026-12-21T17:25:56+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-23"
+    },
+    "http://arxiv.org/abs/2612.35259v1": {
+      "url": "http://arxiv.org/abs/2612.35259v1",
+      "title": "RoboNemesis: Active Testing of Agentic Robotics",
+      "published": "2026-12-21T17:17:53+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-23"
+    },
+    "http://arxiv.org/abs/2612.35237v1": {
+      "url": "http://arxiv.org/abs/2612.35237v1",
+      "title": "CPAR: Current-Anchored Future Prediction with Progressive Action Refinement for World Action Models",
+      "published": "2026-12-21T17:09:16+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-23"
+    },
+    "http://arxiv.org/abs/2612.35234v1": {
+      "url": "http://arxiv.org/abs/2612.35234v1",
+      "title": "Keep Moving, Robot",
+      "published": "2026-12-21T17:07:21+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-23"
+    },
+    "http://arxiv.org/abs/2612.35217v1": {
+      "url": "http://arxiv.org/abs/2612.35217v1",
+      "title": "Embodied Agents of Chaos: Characterizing Interaction Vulnerabilities in Foundation-Model-Driven Robots through Situated Red Teaming",
+      "published": "2026-12-21T16:59:23+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-23"
+    },
+    "http://arxiv.org/abs/2612.35204v1": {
+      "url": "http://arxiv.org/abs/2612.35204v1",
+      "title": "HoloAgent-1 Technical Report",
+      "published": "2026-12-21T16:55:55+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-23"
+    },
+    "http://arxiv.org/abs/2612.35193v1": {
+      "url": "http://arxiv.org/abs/2612.35193v1",
+      "title": "DR-JEPA: Dead Reckoning with JEPA World Models for Long-Horizon Manipulation under Unreliable Vision",
+      "published": "2026-12-21T16:51:08+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-23"
+    },
+    "http://arxiv.org/abs/2612.35168v1": {
+      "url": "http://arxiv.org/abs/2612.35168v1",
+      "title": "When Visual Signals Fade: Detecting Failures in Vision-Language-Action Models",
+      "published": "2026-12-21T16:39:18+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-23"
+    },
+    "http://arxiv.org/abs/2612.35146v1": {
+      "url": "http://arxiv.org/abs/2612.35146v1",
+      "title": "Datum: A Simple yet Surprisingly Strong Baseline for Native Robot-Use Agents",
+      "published": "2026-12-21T16:30:59+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-23"
+    },
+    "http://arxiv.org/abs/2612.35138v1": {
+      "url": "http://arxiv.org/abs/2612.35138v1",
+      "title": "A Cross-Embodiment Agent for Humanoid Loco-Manipulation",
+      "published": "2026-12-21T16:28:02+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-23"
+    },
+    "http://arxiv.org/abs/2612.35137v1": {
+      "url": "http://arxiv.org/abs/2612.35137v1",
+      "title": "SafeRobo: Real-World Data for Training Generalist Robots in Safe Manipulation",
+      "published": "2026-12-21T16:27:51+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-23"
+    },
+    "http://arxiv.org/abs/2612.35065v1": {
+      "url": "http://arxiv.org/abs/2612.35065v1",
+      "title": "DyFlow: Learning Motion-aware Representations for Vision-Language-Action Flow Policies",
+      "published": "2026-12-21T15:52:33+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-23"
+    },
+    "http://arxiv.org/abs/2612.35054v1": {
+      "url": "http://arxiv.org/abs/2612.35054v1",
+      "title": "Action Error Is Not Consequence: Closed-Loop Memory Allocation for Vision-Language-Action Policies",
+      "published": "2026-12-21T15:45:20+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-23"
+    },
+    "http://arxiv.org/abs/2612.35038v1": {
+      "url": "http://arxiv.org/abs/2612.35038v1",
+      "title": "Measuring progress in embodied AI for autonomous scientific experimentation",
+      "published": "2026-12-21T15:36:22+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-23"
+    },
+    "http://arxiv.org/abs/2612.35027v1": {
+      "url": "http://arxiv.org/abs/2612.35027v1",
+      "title": "AgriVFMBench: Are Vision Foundation Models Ready for Agricultural Robots in the Field?",
+      "published": "2026-12-21T15:33:36+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-23"
+    },
+    "http://arxiv.org/abs/2612.34900v1": {
+      "url": "http://arxiv.org/abs/2612.34900v1",
+      "title": "TerraPlan: An Agentic Terrain Adaptation Framework for Robot Navigation Across Platforms",
+      "published": "2026-12-21T14:34:43+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-23"
+    },
+    "http://arxiv.org/abs/2612.34891v1": {
+      "url": "http://arxiv.org/abs/2612.34891v1",
+      "title": "FoCo-WAM: Force-Enhanced Counterfactual World Action Models for LLM-Based Robot Agents",
+      "published": "2026-12-21T14:29:00+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-23"
+    },
+    "http://arxiv.org/abs/2612.34830v1": {
+      "url": "http://arxiv.org/abs/2612.34830v1",
+      "title": "PARIS: A Physical Agent-in-the-Loop Recursive Improvement System for High-Precision Robotic Manipulation",
+      "published": "2026-12-21T13:59:53+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-23"
+    },
+    "http://arxiv.org/abs/2612.34811v1": {
+      "url": "http://arxiv.org/abs/2612.34811v1",
+      "title": "LiveRUA: Towards Real-Time, Physically Interactive Robot-Use Agents",
+      "published": "2026-12-21T13:52:24+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-23"
+    },
+    "http://arxiv.org/abs/2612.34800v1": {
+      "url": "http://arxiv.org/abs/2612.34800v1",
+      "title": "FS-Nav: A Parallel Fast-Slow Dual-System Framework for Large-Model-Based Zero-Shot Object Navigation",
+      "published": "2026-12-21T13:46:09+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-23"
+    },
+    "http://arxiv.org/abs/2612.34636v1": {
+      "url": "http://arxiv.org/abs/2612.34636v1",
+      "title": "UDA: Universal Dynamics Alignment for Humanoid Loco-Manipulation",
+      "published": "2026-12-21T12:16:35+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-23"
+    },
+    "http://arxiv.org/abs/2612.34519v1": {
+      "url": "http://arxiv.org/abs/2612.34519v1",
+      "title": "When Does Looking Help? Measuring Visuomotor Policies Against a Blind Floor",
+      "published": "2026-12-21T11:01:05+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-23"
+    },
+    "http://arxiv.org/abs/2612.34431v1": {
+      "url": "http://arxiv.org/abs/2612.34431v1",
+      "title": "Unisis: AI Agent for Embodied Intelligence that Enables Simulation, Rendering, Synthesis, Learning, Validation, and Deployment",
+      "published": "2026-12-21T09:59:07+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-23"
+    },
+    "http://arxiv.org/abs/2612.34418v1": {
+      "url": "http://arxiv.org/abs/2612.34418v1",
+      "title": "QH Align: Pre-Adaptation Selection of Vision Language Action Models via First-Step Noise-Representation Alignment",
+      "published": "2026-12-21T09:52:30+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-23"
     }
   },
   "initialized": true,
   "baseline_day": "2026-11-18",
-  "last_run": "2026-12-22T05:39:19.704325+08:00"
+  "last_run": "2026-12-23T03:54:38.928614+08:00"
 }
