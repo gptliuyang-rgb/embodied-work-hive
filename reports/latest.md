@@ -1,4 +1,4 @@
-# 具身智能技术雷达 · 2026-12-23
+# 具身智能技术雷达 · 2026-12-24
 
 时区：Asia/Shanghai。以下为公开来源线索，所有技术结论均需阅读原文确认。
 
@@ -10,77 +10,77 @@
 
 ## 来源线索
 
-### 1. Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots
+### 1. Ordered Action Transport for Generative Robot Policies
 
-来源：arXiv Robotics Agents · 发表时间：2026-12-21T18:59:02+00:00
+来源：arXiv Robotics Agents · 发表时间：2026-12-22T18:58:10+00:00
 
-[查看原始来源](<http://arxiv.org/abs/2612.35514v1>) · 证据类型：paper_metadata
+[查看原始来源](<http://arxiv.org/abs/2612.37738v1>) · 证据类型：paper_metadata
 
-### 2. Driving-LRM: 4D Large Reconstruction Model for Driving Scenes
+### 2. Close encounters: decentralized multi-agent policy learning for contact-rich embodied interaction
 
-来源：arXiv Robotics Agents · 发表时间：2026-12-21T18:59:01+00:00
+来源：arXiv Robotics Agents · 发表时间：2026-12-22T18:58:03+00:00
 
-[查看原始来源](<http://arxiv.org/abs/2612.35513v1>) · 证据类型：paper_metadata
+[查看原始来源](<http://arxiv.org/abs/2612.37736v1>) · 证据类型：paper_metadata
 
-### 3. DexWLA: Scaling Embodied Foundation Models for Agentic Dexterous Manipulation
+### 3. Frontier Models are Strong Closed-Loop Drivers
 
-来源：arXiv Robotics Agents · 发表时间：2026-12-21T18:44:21+00:00
+来源：arXiv Robotics Agents · 发表时间：2026-12-22T18:39:32+00:00
 
-[查看原始来源](<http://arxiv.org/abs/2612.35449v1>) · 证据类型：paper_metadata
+[查看原始来源](<http://arxiv.org/abs/2612.37685v1>) · 证据类型：paper_metadata
 
-### 4. RoboVIF: Do Robots Follow What They Are Shown?
+### 4. PipeKV: Low-Latency Inference for Flow-Matching Robot Policies via Progressive KV Refresh
 
-来源：arXiv Robotics Agents · 发表时间：2026-12-21T17:58:04+00:00
+来源：arXiv Robotics Agents · 发表时间：2026-12-22T18:25:03+00:00
 
-[查看原始来源](<http://arxiv.org/abs/2612.35352v1>) · 证据类型：paper_metadata
+[查看原始来源](<http://arxiv.org/abs/2612.37657v1>) · 证据类型：paper_metadata
 
-### 5. Project MoMaInf: Towards Scaling and Standardizing Sandbox Infrastructure for Embodied Agents
+### 5. Speak, Plan, Switch: A Benchmark and Interactive Agent Harness for Acting on Evolving User Intent
 
-来源：arXiv Robotics Agents · 发表时间：2026-12-21T17:56:03+00:00
+来源：arXiv Robotics Agents · 发表时间：2026-12-22T18:05:51+00:00
 
-[查看原始来源](<http://arxiv.org/abs/2612.35350v1>) · 证据类型：paper_metadata
+[查看原始来源](<http://arxiv.org/abs/2612.37610v1>) · 证据类型：paper_metadata
 
-### 6. From AI/machine learning to governed action: a datadriven microservice-based architecture for cognitive agentic digital twins
+### 6. Body-of-Thought: Benchmarking Agentic Programming with Whole-body Physical Reasoning
 
-来源：arXiv Robotics Agents · 发表时间：2026-12-21T17:54:07+00:00
+来源：arXiv Robotics Agents · 发表时间：2026-12-22T18:00:12+00:00
 
-[查看原始来源](<http://arxiv.org/abs/2612.35342v1>) · 证据类型：paper_metadata
+[查看原始来源](<http://arxiv.org/abs/2612.37604v1>) · 证据类型：paper_metadata
 
-### 7. Autonomous Agentic Learning of Manipulation Skills from a Single Teleoperation Demonstration
+### 7. CooperTrace: Cooperative Multi-Modal End-to-End Motion Prediction via V2X Communication
 
-来源：arXiv Robotics Agents · 发表时间：2026-12-21T17:25:56+00:00
+来源：arXiv Robotics Agents · 发表时间：2026-12-22T17:39:02+00:00
 
-[查看原始来源](<http://arxiv.org/abs/2612.35284v1>) · 证据类型：paper_metadata
+[查看原始来源](<http://arxiv.org/abs/2612.37560v1>) · 证据类型：paper_metadata
 
-### 8. RoboNemesis: Active Testing of Agentic Robotics
+### 8. PER: Learning Active Perception for Bimanual Manipulation via Role and Viewpoint Prediction
 
-来源：arXiv Robotics Agents · 发表时间：2026-12-21T17:17:53+00:00
+来源：arXiv Robotics Agents · 发表时间：2026-12-22T17:24:20+00:00
 
-[查看原始来源](<http://arxiv.org/abs/2612.35259v1>) · 证据类型：paper_metadata
+[查看原始来源](<http://arxiv.org/abs/2612.37531v1>) · 证据类型：paper_metadata
 
-### 9. CPAR: Current-Anchored Future Prediction with Progressive Action Refinement for World Action Models
+### 9. Whole-Body Coordination in Mobile Manipulation: When, How, and to What End?
 
-来源：arXiv Robotics Agents · 发表时间：2026-12-21T17:09:16+00:00
+来源：arXiv Robotics Agents · 发表时间：2026-12-22T17:21:49+00:00
 
-[查看原始来源](<http://arxiv.org/abs/2612.35237v1>) · 证据类型：paper_metadata
+[查看原始来源](<http://arxiv.org/abs/2612.37522v1>) · 证据类型：paper_metadata
 
-### 10. Keep Moving, Robot
+### 10. RUA-Arena: Benchmarking Recursive Self-Improvement for Robot-Use Agents
 
-来源：arXiv Robotics Agents · 发表时间：2026-12-21T17:07:21+00:00
+来源：arXiv Robotics Agents · 发表时间：2026-12-22T17:18:34+00:00
 
-[查看原始来源](<http://arxiv.org/abs/2612.35234v1>) · 证据类型：paper_metadata
+[查看原始来源](<http://arxiv.org/abs/2612.37516v1>) · 证据类型：paper_metadata
 
-### 11. Embodied Agents of Chaos: Characterizing Interaction Vulnerabilities in Foundation-Model-Driven Robots through Situated Red Teaming
+### 11. AgenDexGrasp: Universal Dexterous Grasping with Agent-Learned Skills
 
-来源：arXiv Robotics Agents · 发表时间：2026-12-21T16:59:23+00:00
+来源：arXiv Robotics Agents · 发表时间：2026-12-22T15:44:06+00:00
 
-[查看原始来源](<http://arxiv.org/abs/2612.35217v1>) · 证据类型：paper_metadata
+[查看原始来源](<http://arxiv.org/abs/2612.37328v1>) · 证据类型：paper_metadata
 
-### 12. HoloAgent-1 Technical Report
+### 12. Exploring Simple Emergent Intelligence through Organic Learning
 
-来源：arXiv Robotics Agents · 发表时间：2026-12-21T16:55:55+00:00
+来源：arXiv Robotics Agents · 发表时间：2026-12-22T15:06:43+00:00
 
-[查看原始来源](<http://arxiv.org/abs/2612.35204v1>) · 证据类型：paper_metadata
+[查看原始来源](<http://arxiv.org/abs/2612.37237v1>) · 证据类型：paper_metadata
 
 ## 来源健康状态
 

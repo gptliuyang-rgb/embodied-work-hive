@@ -5191,9 +5191,249 @@
       "evidence": "paper_metadata",
       "source": "arXiv Robotics Agents",
       "first_seen": "2026-12-23"
+    },
+    "http://arxiv.org/abs/2612.37738v1": {
+      "url": "http://arxiv.org/abs/2612.37738v1",
+      "title": "Ordered Action Transport for Generative Robot Policies",
+      "published": "2026-12-22T18:58:10+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-24"
+    },
+    "http://arxiv.org/abs/2612.37736v1": {
+      "url": "http://arxiv.org/abs/2612.37736v1",
+      "title": "Close encounters: decentralized multi-agent policy learning for contact-rich embodied interaction",
+      "published": "2026-12-22T18:58:03+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-24"
+    },
+    "http://arxiv.org/abs/2612.37685v1": {
+      "url": "http://arxiv.org/abs/2612.37685v1",
+      "title": "Frontier Models are Strong Closed-Loop Drivers",
+      "published": "2026-12-22T18:39:32+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-24"
+    },
+    "http://arxiv.org/abs/2612.37657v1": {
+      "url": "http://arxiv.org/abs/2612.37657v1",
+      "title": "PipeKV: Low-Latency Inference for Flow-Matching Robot Policies via Progressive KV Refresh",
+      "published": "2026-12-22T18:25:03+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-24"
+    },
+    "http://arxiv.org/abs/2612.37610v1": {
+      "url": "http://arxiv.org/abs/2612.37610v1",
+      "title": "Speak, Plan, Switch: A Benchmark and Interactive Agent Harness for Acting on Evolving User Intent",
+      "published": "2026-12-22T18:05:51+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-24"
+    },
+    "http://arxiv.org/abs/2612.37604v1": {
+      "url": "http://arxiv.org/abs/2612.37604v1",
+      "title": "Body-of-Thought: Benchmarking Agentic Programming with Whole-body Physical Reasoning",
+      "published": "2026-12-22T18:00:12+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-24"
+    },
+    "http://arxiv.org/abs/2612.37560v1": {
+      "url": "http://arxiv.org/abs/2612.37560v1",
+      "title": "CooperTrace: Cooperative Multi-Modal End-to-End Motion Prediction via V2X Communication",
+      "published": "2026-12-22T17:39:02+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-24"
+    },
+    "http://arxiv.org/abs/2612.37531v1": {
+      "url": "http://arxiv.org/abs/2612.37531v1",
+      "title": "PER: Learning Active Perception for Bimanual Manipulation via Role and Viewpoint Prediction",
+      "published": "2026-12-22T17:24:20+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-24"
+    },
+    "http://arxiv.org/abs/2612.37522v1": {
+      "url": "http://arxiv.org/abs/2612.37522v1",
+      "title": "Whole-Body Coordination in Mobile Manipulation: When, How, and to What End?",
+      "published": "2026-12-22T17:21:49+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-24"
+    },
+    "http://arxiv.org/abs/2612.37516v1": {
+      "url": "http://arxiv.org/abs/2612.37516v1",
+      "title": "RUA-Arena: Benchmarking Recursive Self-Improvement for Robot-Use Agents",
+      "published": "2026-12-22T17:18:34+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-24"
+    },
+    "http://arxiv.org/abs/2612.37328v1": {
+      "url": "http://arxiv.org/abs/2612.37328v1",
+      "title": "AgenDexGrasp: Universal Dexterous Grasping with Agent-Learned Skills",
+      "published": "2026-12-22T15:44:06+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-24"
+    },
+    "http://arxiv.org/abs/2612.37237v1": {
+      "url": "http://arxiv.org/abs/2612.37237v1",
+      "title": "Exploring Simple Emergent Intelligence through Organic Learning",
+      "published": "2026-12-22T15:06:43+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-24"
+    },
+    "http://arxiv.org/abs/2612.37232v1": {
+      "url": "http://arxiv.org/abs/2612.37232v1",
+      "title": "StreamingRUA: Physical Choices Are All You Need for Streaming Robot-Use Agents",
+      "published": "2026-12-22T15:01:18+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-24"
+    },
+    "http://arxiv.org/abs/2612.37227v1": {
+      "url": "http://arxiv.org/abs/2612.37227v1",
+      "title": "Learning to Generalize across Visual Domains for Vision-Language-Action Models",
+      "published": "2026-12-22T14:58:37+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-24"
+    },
+    "http://arxiv.org/abs/2612.37225v1": {
+      "url": "http://arxiv.org/abs/2612.37225v1",
+      "title": "Agentic Robotic Ultrasound with an LLM Coding Agent",
+      "published": "2026-12-22T14:58:20+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-24"
+    },
+    "http://arxiv.org/abs/2612.37187v1": {
+      "url": "http://arxiv.org/abs/2612.37187v1",
+      "title": "Physical intelligence through interaction and unified belief-grounded reasoning",
+      "published": "2026-12-22T14:38:53+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-24"
+    },
+    "http://arxiv.org/abs/2612.37123v1": {
+      "url": "http://arxiv.org/abs/2612.37123v1",
+      "title": "Linker-IRIS: Imagined References for Interaction Synthesis",
+      "published": "2026-12-22T14:09:53+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-24"
+    },
+    "http://arxiv.org/abs/2612.37085v1": {
+      "url": "http://arxiv.org/abs/2612.37085v1",
+      "title": "ForceSteer: Force-Guided Noise and Compliance Steering for Real-World VLA Reinforcement Learning",
+      "published": "2026-12-22T13:53:08+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-24"
+    },
+    "http://arxiv.org/abs/2612.37079v1": {
+      "url": "http://arxiv.org/abs/2612.37079v1",
+      "title": "Parallelizing Flows for One-Pass Action Generation",
+      "published": "2026-12-22T13:51:49+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-24"
+    },
+    "http://arxiv.org/abs/2612.37035v1": {
+      "url": "http://arxiv.org/abs/2612.37035v1",
+      "title": "TouchICL: Efficient and Evolving Tactile In-Context Learning for Contact-Rich Robot Manipulation",
+      "published": "2026-12-22T13:31:03+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-24"
+    },
+    "http://arxiv.org/abs/2612.37020v1": {
+      "url": "http://arxiv.org/abs/2612.37020v1",
+      "title": "Situating Memory for Embodied Navigation",
+      "published": "2026-12-22T13:21:52+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-24"
+    },
+    "http://arxiv.org/abs/2612.36946v1": {
+      "url": "http://arxiv.org/abs/2612.36946v1",
+      "title": "VSAP: Visual Servoing as Policies -- Agentic Design for Real-Time Manipulation",
+      "published": "2026-12-22T12:44:22+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-24"
+    },
+    "http://arxiv.org/abs/2612.36646v1": {
+      "url": "http://arxiv.org/abs/2612.36646v1",
+      "title": "Grounding Visual Evidence for Long-Range Language-Conditioned Navigation",
+      "published": "2026-12-22T09:40:32+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-24"
+    },
+    "http://arxiv.org/abs/2612.36544v1": {
+      "url": "http://arxiv.org/abs/2612.36544v1",
+      "title": "Multi-Domain Scenario Specification and Simulation",
+      "published": "2026-12-22T08:32:06+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-24"
+    },
+    "http://arxiv.org/abs/2612.36514v1": {
+      "url": "http://arxiv.org/abs/2612.36514v1",
+      "title": "HingeTrace: Learning Transferable 3D Motion Guidance for Articulated Object Manipulation",
+      "published": "2026-12-22T08:11:11+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-24"
+    },
+    "http://arxiv.org/abs/2612.36513v1": {
+      "url": "http://arxiv.org/abs/2612.36513v1",
+      "title": "TempoPlan: Programmatic Task Planning with Online Scene Adaptation for Laboratory Robotics",
+      "published": "2026-12-22T08:11:05+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-24"
+    },
+    "http://arxiv.org/abs/2612.36461v1": {
+      "url": "http://arxiv.org/abs/2612.36461v1",
+      "title": "FlashRobo: Your VLM is a Robot Policy via Real-Time Reasoning",
+      "published": "2026-12-22T07:40:33+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-24"
+    },
+    "http://arxiv.org/abs/2612.36454v1": {
+      "url": "http://arxiv.org/abs/2612.36454v1",
+      "title": "Alignment-Keyed Replay: Retrieving by Execution Phase to Specialize Vision-Language-Action Models",
+      "published": "2026-12-22T07:32:17+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-24"
+    },
+    "http://arxiv.org/abs/2612.36440v1": {
+      "url": "http://arxiv.org/abs/2612.36440v1",
+      "title": "PIVOT: Reference-Calibrated Progress from Vision-Language-Action Representations",
+      "published": "2026-12-22T07:23:26+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-24"
+    },
+    "http://arxiv.org/abs/2612.36391v1": {
+      "url": "http://arxiv.org/abs/2612.36391v1",
+      "title": "ForceDuplex: Full-Duplex Force-Aware Robot Agents that Listen, Feel and Revise While Acting",
+      "published": "2026-12-22T06:36:59+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-24"
     }
   },
   "initialized": true,
   "baseline_day": "2026-11-18",
-  "last_run": "2026-12-23T03:54:38.928614+08:00"
+  "last_run": "2026-12-24T03:34:47.938996+08:00"
 }
