@@ -1,4 +1,4 @@
-# 具身智能技术雷达 · 2026-12-24
+# 具身智能技术雷达 · 2026-12-25
 
 时区：Asia/Shanghai。以下为公开来源线索，所有技术结论均需阅读原文确认。
 
@@ -10,77 +10,77 @@
 
 ## 来源线索
 
-### 1. Ordered Action Transport for Generative Robot Policies
+### 1. Belief in Hand: Purely Tactile Object Reorientation from Unknown Initial Poses
 
-来源：arXiv Robotics Agents · 发表时间：2026-12-22T18:58:10+00:00
+来源：arXiv Robotics Agents · 发表时间：2026-12-23T18:53:43+00:00
 
-[查看原始来源](<http://arxiv.org/abs/2612.37738v1>) · 证据类型：paper_metadata
+[查看原始来源](<http://arxiv.org/abs/2612.39744v1>) · 证据类型：paper_metadata
 
-### 2. Close encounters: decentralized multi-agent policy learning for contact-rich embodied interaction
+### 2. Differentiable evolution of agile agents
 
-来源：arXiv Robotics Agents · 发表时间：2026-12-22T18:58:03+00:00
+来源：arXiv Robotics Agents · 发表时间：2026-12-23T18:43:16+00:00
 
-[查看原始来源](<http://arxiv.org/abs/2612.37736v1>) · 证据类型：paper_metadata
+[查看原始来源](<http://arxiv.org/abs/2612.39717v1>) · 证据类型：paper_metadata
 
-### 3. Frontier Models are Strong Closed-Loop Drivers
+### 3. Glassmaker: Reconstructing Complex Transparent Objects From Images
 
-来源：arXiv Robotics Agents · 发表时间：2026-12-22T18:39:32+00:00
+来源：arXiv Robotics Agents · 发表时间：2026-12-23T16:37:58+00:00
 
-[查看原始来源](<http://arxiv.org/abs/2612.37685v1>) · 证据类型：paper_metadata
+[查看原始来源](<http://arxiv.org/abs/2612.39476v1>) · 证据类型：paper_metadata
 
-### 4. PipeKV: Low-Latency Inference for Flow-Matching Robot Policies via Progressive KV Refresh
+### 4. OpenXNav: A Generalist Physical Agent for Any Open-World Navigation
 
-来源：arXiv Robotics Agents · 发表时间：2026-12-22T18:25:03+00:00
+来源：arXiv Robotics Agents · 发表时间：2026-12-23T14:26:03+00:00
 
-[查看原始来源](<http://arxiv.org/abs/2612.37657v1>) · 证据类型：paper_metadata
+[查看原始来源](<http://arxiv.org/abs/2612.39195v1>) · 证据类型：paper_metadata
 
-### 5. Speak, Plan, Switch: A Benchmark and Interactive Agent Harness for Acting on Evolving User Intent
+### 5. MARPLE: Large Language Models Are Scalable Robot Policy Learners
 
-来源：arXiv Robotics Agents · 发表时间：2026-12-22T18:05:51+00:00
+来源：arXiv Robotics Agents · 发表时间：2026-12-23T14:13:09+00:00
 
-[查看原始来源](<http://arxiv.org/abs/2612.37610v1>) · 证据类型：paper_metadata
+[查看原始来源](<http://arxiv.org/abs/2612.39169v1>) · 证据类型：paper_metadata
 
-### 6. Body-of-Thought: Benchmarking Agentic Programming with Whole-body Physical Reasoning
+### 6. LatentBFM: A Latent-Predictive Behavioral Foundation Model for Zero-Shot Humanoid Whole-Body Control
 
-来源：arXiv Robotics Agents · 发表时间：2026-12-22T18:00:12+00:00
+来源：arXiv Robotics Agents · 发表时间：2026-12-23T14:07:01+00:00
 
-[查看原始来源](<http://arxiv.org/abs/2612.37604v1>) · 证据类型：paper_metadata
+[查看原始来源](<http://arxiv.org/abs/2612.39159v1>) · 证据类型：paper_metadata
 
-### 7. CooperTrace: Cooperative Multi-Modal End-to-End Motion Prediction via V2X Communication
+### 7. MARLIN-VLA: Motion-Aware Representation Learning with Intermediate-Layer Networks for Disturbed Docking
 
-来源：arXiv Robotics Agents · 发表时间：2026-12-22T17:39:02+00:00
+来源：arXiv Robotics Agents · 发表时间：2026-12-23T13:04:55+00:00
 
-[查看原始来源](<http://arxiv.org/abs/2612.37560v1>) · 证据类型：paper_metadata
+[查看原始来源](<http://arxiv.org/abs/2612.39048v1>) · 证据类型：paper_metadata
 
-### 8. PER: Learning Active Perception for Bimanual Manipulation via Role and Viewpoint Prediction
+### 8. Selection, Not Compression: Adaptive Context Management for Embodied Agents in Long-Horizon Manipulation
 
-来源：arXiv Robotics Agents · 发表时间：2026-12-22T17:24:20+00:00
+来源：arXiv Robotics Agents · 发表时间：2026-12-23T12:56:57+00:00
 
-[查看原始来源](<http://arxiv.org/abs/2612.37531v1>) · 证据类型：paper_metadata
+[查看原始来源](<http://arxiv.org/abs/2612.39037v1>) · 证据类型：paper_metadata
 
-### 9. Whole-Body Coordination in Mobile Manipulation: When, How, and to What End?
+### 9. RoboWeave: A Probabilistic Neural Skill Graph for Continual Decoupled Manipulation
 
-来源：arXiv Robotics Agents · 发表时间：2026-12-22T17:21:49+00:00
+来源：arXiv Robotics Agents · 发表时间：2026-12-23T11:55:30+00:00
 
-[查看原始来源](<http://arxiv.org/abs/2612.37522v1>) · 证据类型：paper_metadata
+[查看原始来源](<http://arxiv.org/abs/2612.38929v1>) · 证据类型：paper_metadata
 
-### 10. RUA-Arena: Benchmarking Recursive Self-Improvement for Robot-Use Agents
+### 10. Symmetry Need Not Be Broken: Cyclic Precedence in Decentralized Multi-Agent Planning
 
-来源：arXiv Robotics Agents · 发表时间：2026-12-22T17:18:34+00:00
+来源：arXiv Robotics Agents · 发表时间：2026-12-23T10:17:09+00:00
 
-[查看原始来源](<http://arxiv.org/abs/2612.37516v1>) · 证据类型：paper_metadata
+[查看原始来源](<http://arxiv.org/abs/2612.38773v1>) · 证据类型：paper_metadata
 
-### 11. AgenDexGrasp: Universal Dexterous Grasping with Agent-Learned Skills
+### 11. Fast-CogNav: Efficient Cognitive Process Modeling for Object Goal Navigation with LLMs
 
-来源：arXiv Robotics Agents · 发表时间：2026-12-22T15:44:06+00:00
+来源：arXiv Robotics Agents · 发表时间：2026-12-23T10:15:27+00:00
 
-[查看原始来源](<http://arxiv.org/abs/2612.37328v1>) · 证据类型：paper_metadata
+[查看原始来源](<http://arxiv.org/abs/2612.38771v1>) · 证据类型：paper_metadata
 
-### 12. Exploring Simple Emergent Intelligence through Organic Learning
+### 12. Predicting What Matters: Calibrated Action Risk for Accepting Latent Forecasts in Dynamic Robot Manipulation
 
-来源：arXiv Robotics Agents · 发表时间：2026-12-22T15:06:43+00:00
+来源：arXiv Robotics Agents · 发表时间：2026-12-23T09:26:02+00:00
 
-[查看原始来源](<http://arxiv.org/abs/2612.37237v1>) · 证据类型：paper_metadata
+[查看原始来源](<http://arxiv.org/abs/2612.38688v1>) · 证据类型：paper_metadata
 
 ## 来源健康状态
 
@@ -88,7 +88,7 @@
 - Sunday Robotics：ok，匹配 4 条
 - Physical Intelligence：failed，匹配 0 条（HTTPError 429）
 - Dyna Robotics：ok，匹配 7 条
-- Anthropic Research：ok，匹配 3 条
+- Anthropic Research：ok，匹配 2 条
 - Anthropic Engineering：ok，匹配 9 条
 - OpenAI：ok，匹配 2 条
 - arXiv Robotics Agents：ok，匹配 30 条

@@ -5431,9 +5431,249 @@
       "evidence": "paper_metadata",
       "source": "arXiv Robotics Agents",
       "first_seen": "2026-12-24"
+    },
+    "http://arxiv.org/abs/2612.39744v1": {
+      "url": "http://arxiv.org/abs/2612.39744v1",
+      "title": "Belief in Hand: Purely Tactile Object Reorientation from Unknown Initial Poses",
+      "published": "2026-12-23T18:53:43+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-25"
+    },
+    "http://arxiv.org/abs/2612.39717v1": {
+      "url": "http://arxiv.org/abs/2612.39717v1",
+      "title": "Differentiable evolution of agile agents",
+      "published": "2026-12-23T18:43:16+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-25"
+    },
+    "http://arxiv.org/abs/2612.39476v1": {
+      "url": "http://arxiv.org/abs/2612.39476v1",
+      "title": "Glassmaker: Reconstructing Complex Transparent Objects From Images",
+      "published": "2026-12-23T16:37:58+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-25"
+    },
+    "http://arxiv.org/abs/2612.39195v1": {
+      "url": "http://arxiv.org/abs/2612.39195v1",
+      "title": "OpenXNav: A Generalist Physical Agent for Any Open-World Navigation",
+      "published": "2026-12-23T14:26:03+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-25"
+    },
+    "http://arxiv.org/abs/2612.39169v1": {
+      "url": "http://arxiv.org/abs/2612.39169v1",
+      "title": "MARPLE: Large Language Models Are Scalable Robot Policy Learners",
+      "published": "2026-12-23T14:13:09+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-25"
+    },
+    "http://arxiv.org/abs/2612.39159v1": {
+      "url": "http://arxiv.org/abs/2612.39159v1",
+      "title": "LatentBFM: A Latent-Predictive Behavioral Foundation Model for Zero-Shot Humanoid Whole-Body Control",
+      "published": "2026-12-23T14:07:01+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-25"
+    },
+    "http://arxiv.org/abs/2612.39048v1": {
+      "url": "http://arxiv.org/abs/2612.39048v1",
+      "title": "MARLIN-VLA: Motion-Aware Representation Learning with Intermediate-Layer Networks for Disturbed Docking",
+      "published": "2026-12-23T13:04:55+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-25"
+    },
+    "http://arxiv.org/abs/2612.39037v1": {
+      "url": "http://arxiv.org/abs/2612.39037v1",
+      "title": "Selection, Not Compression: Adaptive Context Management for Embodied Agents in Long-Horizon Manipulation",
+      "published": "2026-12-23T12:56:57+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-25"
+    },
+    "http://arxiv.org/abs/2612.38929v1": {
+      "url": "http://arxiv.org/abs/2612.38929v1",
+      "title": "RoboWeave: A Probabilistic Neural Skill Graph for Continual Decoupled Manipulation",
+      "published": "2026-12-23T11:55:30+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-25"
+    },
+    "http://arxiv.org/abs/2612.38773v1": {
+      "url": "http://arxiv.org/abs/2612.38773v1",
+      "title": "Symmetry Need Not Be Broken: Cyclic Precedence in Decentralized Multi-Agent Planning",
+      "published": "2026-12-23T10:17:09+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-25"
+    },
+    "http://arxiv.org/abs/2612.38771v1": {
+      "url": "http://arxiv.org/abs/2612.38771v1",
+      "title": "Fast-CogNav: Efficient Cognitive Process Modeling for Object Goal Navigation with LLMs",
+      "published": "2026-12-23T10:15:27+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-25"
+    },
+    "http://arxiv.org/abs/2612.38688v1": {
+      "url": "http://arxiv.org/abs/2612.38688v1",
+      "title": "Predicting What Matters: Calibrated Action Risk for Accepting Latent Forecasts in Dynamic Robot Manipulation",
+      "published": "2026-12-23T09:26:02+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-25"
+    },
+    "http://arxiv.org/abs/2612.38685v1": {
+      "url": "http://arxiv.org/abs/2612.38685v1",
+      "title": "GoForward: Geometry- and Observation-Grounded Feed-Forward 4D Gaussian Reconstruction for Autonomous Driving",
+      "published": "2026-12-23T09:24:11+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-25"
+    },
+    "http://arxiv.org/abs/2612.38679v1": {
+      "url": "http://arxiv.org/abs/2612.38679v1",
+      "title": "Agent-Guided Reinforcement Learning for Robot Policy Improvement",
+      "published": "2026-12-23T09:20:16+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-25"
+    },
+    "http://arxiv.org/abs/2612.38661v1": {
+      "url": "http://arxiv.org/abs/2612.38661v1",
+      "title": "What Makes a Good Harness for Robot-Use Agents?",
+      "published": "2026-12-23T09:14:38+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-25"
+    },
+    "http://arxiv.org/abs/2612.38641v1": {
+      "url": "http://arxiv.org/abs/2612.38641v1",
+      "title": "Not Your Average Joe: Role-Guided Robot Acclimation at Deployment",
+      "published": "2026-12-23T09:08:45+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-25"
+    },
+    "http://arxiv.org/abs/2612.38446v1": {
+      "url": "http://arxiv.org/abs/2612.38446v1",
+      "title": "JevBot: Embodied Decision Models as Efficient Robot-Use Agents",
+      "published": "2026-12-23T06:59:03+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-25"
+    },
+    "http://arxiv.org/abs/2612.38437v1": {
+      "url": "http://arxiv.org/abs/2612.38437v1",
+      "title": "NUDGE: Efficient Structured Action Correction for Vision-Language-Action Models under Latency",
+      "published": "2026-12-23T06:49:05+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-25"
+    },
+    "http://arxiv.org/abs/2612.38404v1": {
+      "url": "http://arxiv.org/abs/2612.38404v1",
+      "title": "UAV-MapVQA: Evaluating Foundation Models on Instance-to-Entity Grounding Question Answering across UAV Imagery and Vector Maps",
+      "published": "2026-12-23T06:02:38+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-25"
+    },
+    "http://arxiv.org/abs/2612.38342v1": {
+      "url": "http://arxiv.org/abs/2612.38342v1",
+      "title": "Code of Conduct: Code-Only Policies for Embodied Urban Navigation",
+      "published": "2026-12-23T05:06:10+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-25"
+    },
+    "http://arxiv.org/abs/2612.38306v1": {
+      "url": "http://arxiv.org/abs/2612.38306v1",
+      "title": "WorldRUA: Zero-Shot Robot-Use Agents with a Built-in World Model",
+      "published": "2026-12-23T04:36:09+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-25"
+    },
+    "http://arxiv.org/abs/2612.38303v1": {
+      "url": "http://arxiv.org/abs/2612.38303v1",
+      "title": "DexGauge: Benchmarking Dexterous Manipulation Beyond Task Success",
+      "published": "2026-12-23T04:33:31+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-25"
+    },
+    "http://arxiv.org/abs/2612.38163v1": {
+      "url": "http://arxiv.org/abs/2612.38163v1",
+      "title": "Litchi: A Multiscale Agentic Simulator for Physical AI",
+      "published": "2026-12-23T02:03:42+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-25"
+    },
+    "http://arxiv.org/abs/2612.38133v1": {
+      "url": "http://arxiv.org/abs/2612.38133v1",
+      "title": "ResetGuard: Preparing Context Resets Ahead of Demand in On-Device Streaming Vision-Language Navigation",
+      "published": "2026-12-23T01:23:05+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-25"
+    },
+    "http://arxiv.org/abs/2612.38127v1": {
+      "url": "http://arxiv.org/abs/2612.38127v1",
+      "title": "Propose, then Execute: A Fine-Tuned VLM Navigator with a Lattice Map Executor for Human-Aware VLN",
+      "published": "2026-12-23T01:19:11+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-25"
+    },
+    "http://arxiv.org/abs/2612.38122v1": {
+      "url": "http://arxiv.org/abs/2612.38122v1",
+      "title": "VALID: Validation Aware Leaf Influence-weighted Data Mixing for Physical AI Fine-tuning",
+      "published": "2026-12-23T01:12:58+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-25"
+    },
+    "http://arxiv.org/abs/2612.38064v1": {
+      "url": "http://arxiv.org/abs/2612.38064v1",
+      "title": "maPO-Exec: An Execution Ontology for Efficient Multi-Agent Plan Execution and Fault Diagnosis",
+      "published": "2026-12-22T23:47:23+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-25"
+    },
+    "http://arxiv.org/abs/2612.38032v1": {
+      "url": "http://arxiv.org/abs/2612.38032v1",
+      "title": "Towards End-to-End Aerial Robotic Litter Collection",
+      "published": "2026-12-22T23:08:20+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-25"
+    },
+    "http://arxiv.org/abs/2612.37969v1": {
+      "url": "http://arxiv.org/abs/2612.37969v1",
+      "title": "Deep Reinforcement Learning for Planetary Exploration: Deploying IoT Networks During Descent to Titan",
+      "published": "2026-12-22T21:49:20+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-25"
+    },
+    "http://arxiv.org/abs/2612.37926v1": {
+      "url": "http://arxiv.org/abs/2612.37926v1",
+      "title": "DreamJEPA: Scaling Observation Fidelity from Traffic Maps to Cameras",
+      "published": "2026-12-22T21:04:04+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-25"
     }
   },
   "initialized": true,
   "baseline_day": "2026-11-18",
-  "last_run": "2026-12-24T03:34:47.938996+08:00"
+  "last_run": "2026-12-25T03:30:04.202179+08:00"
 }
