@@ -1,4 +1,4 @@
-# 具身智能技术雷达 · 2026-12-25
+# 具身智能技术雷达 · 2026-12-26
 
 时区：Asia/Shanghai。以下为公开来源线索，所有技术结论均需阅读原文确认。
 
@@ -10,77 +10,77 @@
 
 ## 来源线索
 
-### 1. Belief in Hand: Purely Tactile Object Reorientation from Unknown Initial Poses
+### 1. WAM Beats VLA on Most Tasks in a Controlled Comparison
 
-来源：arXiv Robotics Agents · 发表时间：2026-12-23T18:53:43+00:00
+来源：arXiv Robotics Agents · 发表时间：2026-12-24T18:59:52+00:00
 
-[查看原始来源](<http://arxiv.org/abs/2612.39744v1>) · 证据类型：paper_metadata
+[查看原始来源](<http://arxiv.org/abs/2612.41454v1>) · 证据类型：paper_metadata
 
-### 2. Differentiable evolution of agile agents
+### 2. RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents
 
-来源：arXiv Robotics Agents · 发表时间：2026-12-23T18:43:16+00:00
+来源：arXiv Robotics Agents · 发表时间：2026-12-24T18:58:11+00:00
 
-[查看原始来源](<http://arxiv.org/abs/2612.39717v1>) · 证据类型：paper_metadata
+[查看原始来源](<http://arxiv.org/abs/2612.41437v1>) · 证据类型：paper_metadata
 
-### 3. Glassmaker: Reconstructing Complex Transparent Objects From Images
+### 3. ProDigi: Towards Generalized Dexterous Manipulation with Agentic Policies
 
-来源：arXiv Robotics Agents · 发表时间：2026-12-23T16:37:58+00:00
+来源：arXiv Robotics Agents · 发表时间：2026-12-24T18:57:01+00:00
 
-[查看原始来源](<http://arxiv.org/abs/2612.39476v1>) · 证据类型：paper_metadata
+[查看原始来源](<http://arxiv.org/abs/2612.41434v1>) · 证据类型：paper_metadata
 
-### 4. OpenXNav: A Generalist Physical Agent for Any Open-World Navigation
+### 4. GroundedRUA: Local Physical Grounding for Long-Horizon Robot-Use Agents
 
-来源：arXiv Robotics Agents · 发表时间：2026-12-23T14:26:03+00:00
+来源：arXiv Robotics Agents · 发表时间：2026-12-24T17:53:41+00:00
 
-[查看原始来源](<http://arxiv.org/abs/2612.39195v1>) · 证据类型：paper_metadata
+[查看原始来源](<http://arxiv.org/abs/2612.41331v1>) · 证据类型：paper_metadata
 
-### 5. MARPLE: Large Language Models Are Scalable Robot Policy Learners
+### 5. When Should Robot-Use Agents Forget?
 
-来源：arXiv Robotics Agents · 发表时间：2026-12-23T14:13:09+00:00
+来源：arXiv Robotics Agents · 发表时间：2026-12-24T16:02:48+00:00
 
-[查看原始来源](<http://arxiv.org/abs/2612.39169v1>) · 证据类型：paper_metadata
+[查看原始来源](<http://arxiv.org/abs/2612.41181v1>) · 证据类型：paper_metadata
 
-### 6. LatentBFM: A Latent-Predictive Behavioral Foundation Model for Zero-Shot Humanoid Whole-Body Control
+### 6. MF-OPD: On-Policy Distillation for Multi-Task Flow VLAs
 
-来源：arXiv Robotics Agents · 发表时间：2026-12-23T14:07:01+00:00
+来源：arXiv Robotics Agents · 发表时间：2026-12-24T15:30:43+00:00
 
-[查看原始来源](<http://arxiv.org/abs/2612.39159v1>) · 证据类型：paper_metadata
+[查看原始来源](<http://arxiv.org/abs/2612.41128v1>) · 证据类型：paper_metadata
 
-### 7. MARLIN-VLA: Motion-Aware Representation Learning with Intermediate-Layer Networks for Disturbed Docking
+### 7. HyViGS-SLAM: Hybrid Gaussian Splatting SLAM with Classical Visual-Inertial Estimation and Geometric Foundation Model
 
-来源：arXiv Robotics Agents · 发表时间：2026-12-23T13:04:55+00:00
+来源：arXiv Robotics Agents · 发表时间：2026-12-24T15:27:44+00:00
 
-[查看原始来源](<http://arxiv.org/abs/2612.39048v1>) · 证据类型：paper_metadata
+[查看原始来源](<http://arxiv.org/abs/2612.41122v1>) · 证据类型：paper_metadata
 
-### 8. Selection, Not Compression: Adaptive Context Management for Embodied Agents in Long-Horizon Manipulation
+### 8. WSP4VLA: Cross-Task Generalization in Weight Space Programming for Vision-Language-Action Models
 
-来源：arXiv Robotics Agents · 发表时间：2026-12-23T12:56:57+00:00
+来源：arXiv Robotics Agents · 发表时间：2026-12-24T14:15:06+00:00
 
-[查看原始来源](<http://arxiv.org/abs/2612.39037v1>) · 证据类型：paper_metadata
+[查看原始来源](<http://arxiv.org/abs/2612.41035v1>) · 证据类型：paper_metadata
 
-### 9. RoboWeave: A Probabilistic Neural Skill Graph for Continual Decoupled Manipulation
+### 9. $η_0$: On the Emergence of Robot Use Capabilities in Agentic Models
 
-来源：arXiv Robotics Agents · 发表时间：2026-12-23T11:55:30+00:00
+来源：arXiv Robotics Agents · 发表时间：2026-12-24T13:37:56+00:00
 
-[查看原始来源](<http://arxiv.org/abs/2612.38929v1>) · 证据类型：paper_metadata
+[查看原始来源](<http://arxiv.org/abs/2612.40976v1>) · 证据类型：paper_metadata
 
-### 10. Symmetry Need Not Be Broken: Cyclic Precedence in Decentralized Multi-Agent Planning
+### 10. MoRA-World: A World Robots Can Practice In
 
-来源：arXiv Robotics Agents · 发表时间：2026-12-23T10:17:09+00:00
+来源：arXiv Robotics Agents · 发表时间：2026-12-24T13:25:18+00:00
 
-[查看原始来源](<http://arxiv.org/abs/2612.38773v1>) · 证据类型：paper_metadata
+[查看原始来源](<http://arxiv.org/abs/2612.40964v1>) · 证据类型：paper_metadata
 
-### 11. Fast-CogNav: Efficient Cognitive Process Modeling for Object Goal Navigation with LLMs
+### 11. SplatWorlds: Scaling Visual Environment Diversity with 3D Gaussian Splatting World Model for Generalizable Robot Manipulation
 
-来源：arXiv Robotics Agents · 发表时间：2026-12-23T10:15:27+00:00
+来源：arXiv Robotics Agents · 发表时间：2026-12-24T13:06:26+00:00
 
-[查看原始来源](<http://arxiv.org/abs/2612.38771v1>) · 证据类型：paper_metadata
+[查看原始来源](<http://arxiv.org/abs/2612.40948v1>) · 证据类型：paper_metadata
 
-### 12. Predicting What Matters: Calibrated Action Risk for Accepting Latent Forecasts in Dynamic Robot Manipulation
+### 12. WorldPACE: Physically Aligned Post-Training for Reliable World Modeling
 
-来源：arXiv Robotics Agents · 发表时间：2026-12-23T09:26:02+00:00
+来源：arXiv Robotics Agents · 发表时间：2026-12-24T11:44:31+00:00
 
-[查看原始来源](<http://arxiv.org/abs/2612.38688v1>) · 证据类型：paper_metadata
+[查看原始来源](<http://arxiv.org/abs/2612.40834v1>) · 证据类型：paper_metadata
 
 ## 来源健康状态
 
