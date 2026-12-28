@@ -1,4 +1,4 @@
-# 具身智能技术雷达 · 2026-12-28
+# 具身智能技术雷达 · 2026-12-29
 
 时区：Asia/Shanghai。以下为公开来源线索，所有技术结论均需阅读原文确认。
 
@@ -20,7 +20,7 @@
 - Dyna Robotics：ok，匹配 7 条
 - Anthropic Research：ok，匹配 2 条
 - Anthropic Engineering：ok，匹配 9 条
-- OpenAI：ok，匹配 2 条
+- OpenAI：ok，匹配 1 条
 - arXiv Robotics Agents：ok，匹配 30 条
 
 说明：ok 表示读取与解析成功；0 条可能是时间或主题筛选结果。empty_parse 需检查网页结构；failed 表示该来源本轮不可用。
