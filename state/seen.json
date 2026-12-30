@@ -6151,9 +6151,249 @@
       "evidence": "paper_metadata",
       "source": "arXiv Robotics Agents",
       "first_seen": "2026-12-30"
+    },
+    "http://arxiv.org/abs/2612.47174v1": {
+      "url": "http://arxiv.org/abs/2612.47174v1",
+      "title": "Revealing Structure in Movement Variability: A Multi-Domain Analysis of Human Upper-Limb 3D Transport Trajectories",
+      "published": "2026-12-29T18:54:39+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-31"
+    },
+    "http://arxiv.org/abs/2612.47164v1": {
+      "url": "http://arxiv.org/abs/2612.47164v1",
+      "title": "WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations",
+      "published": "2026-12-29T18:51:40+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-31"
+    },
+    "http://arxiv.org/abs/2612.46910v1": {
+      "url": "http://arxiv.org/abs/2612.46910v1",
+      "title": "RoboX: Scaffolding End-to-End Training for Robot Manipulation Agents",
+      "published": "2026-12-29T16:38:38+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-31"
+    },
+    "http://arxiv.org/abs/2612.46896v1": {
+      "url": "http://arxiv.org/abs/2612.46896v1",
+      "title": "When and How to Apply Visual Instructions for Vision-Language-Action Models",
+      "published": "2026-12-29T16:29:02+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-31"
+    },
+    "http://arxiv.org/abs/2612.46877v1": {
+      "url": "http://arxiv.org/abs/2612.46877v1",
+      "title": "Aligned by Default, Divergent on Request:Human LLM Judgments of Social Touch for Embodied AI",
+      "published": "2026-12-29T16:15:34+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-31"
+    },
+    "http://arxiv.org/abs/2612.46803v1": {
+      "url": "http://arxiv.org/abs/2612.46803v1",
+      "title": "DuoRUA: Full-Duplex Human-Robot Interaction While Acting",
+      "published": "2026-12-29T15:32:43+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-31"
+    },
+    "http://arxiv.org/abs/2612.46774v1": {
+      "url": "http://arxiv.org/abs/2612.46774v1",
+      "title": "Keep What You Know, Fix As You Go: Evolving Vision-Language-Action Models Beyond Demonstrations",
+      "published": "2026-12-29T15:13:22+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-31"
+    },
+    "http://arxiv.org/abs/2612.46665v1": {
+      "url": "http://arxiv.org/abs/2612.46665v1",
+      "title": "DriveSys$^2$: How General-Purpose Agents Share Control with Driving Models",
+      "published": "2026-12-29T14:20:03+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-31"
+    },
+    "http://arxiv.org/abs/2612.46574v1": {
+      "url": "http://arxiv.org/abs/2612.46574v1",
+      "title": "RegICL: In-Context Robot Learning with Region-Level Retrieval",
+      "published": "2026-12-29T13:22:13+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-31"
+    },
+    "http://arxiv.org/abs/2612.46521v1": {
+      "url": "http://arxiv.org/abs/2612.46521v1",
+      "title": "DuoFrame: Steering Vision-Language-Action Models Towards Robust Spatial Grounding",
+      "published": "2026-12-29T12:49:16+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-31"
+    },
+    "http://arxiv.org/abs/2612.46308v1": {
+      "url": "http://arxiv.org/abs/2612.46308v1",
+      "title": "Robota-PD: Compressing Reasoning and Accelerating Training in Robot-Use Agents via Privileged Distillation",
+      "published": "2026-12-29T09:52:21+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-31"
+    },
+    "http://arxiv.org/abs/2612.46283v1": {
+      "url": "http://arxiv.org/abs/2612.46283v1",
+      "title": "Instant-RUA: Less Reasoning through Skill and Program Reuse",
+      "published": "2026-12-29T09:29:57+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-31"
+    },
+    "http://arxiv.org/abs/2612.46275v1": {
+      "url": "http://arxiv.org/abs/2612.46275v1",
+      "title": "Deixis: Following Counterfactual Robot Instructions through Two Points",
+      "published": "2026-12-29T09:23:51+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-31"
+    },
+    "http://arxiv.org/abs/2612.46256v1": {
+      "url": "http://arxiv.org/abs/2612.46256v1",
+      "title": "RoSTA-0.1: Embodying an AI Agent in a Surgical Robot -- Needle Driving in Simulated Suturing Without Task Training",
+      "published": "2026-12-29T09:09:51+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-31"
+    },
+    "http://arxiv.org/abs/2612.46251v1": {
+      "url": "http://arxiv.org/abs/2612.46251v1",
+      "title": "Code-Guided Policy Learning",
+      "published": "2026-12-29T09:08:30+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-31"
+    },
+    "http://arxiv.org/abs/2612.46234v1": {
+      "url": "http://arxiv.org/abs/2612.46234v1",
+      "title": "Recursive Sim-to-Real: Co-Evolving a Simulator and a Policy through Physical Self-Improvement",
+      "published": "2026-12-29T08:58:25+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-31"
+    },
+    "http://arxiv.org/abs/2612.46224v1": {
+      "url": "http://arxiv.org/abs/2612.46224v1",
+      "title": "BAAI REAL: A Unified Evaluation Framework for Physical AI in Real-World Applications",
+      "published": "2026-12-29T08:51:45+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-31"
+    },
+    "http://arxiv.org/abs/2612.46093v1": {
+      "url": "http://arxiv.org/abs/2612.46093v1",
+      "title": "MonoEndoPos: Monocular Metric Position Estimation for Tendon-Driven Endoscopic Robots Using Vision-Hysteresis Fusion",
+      "published": "2026-12-29T07:14:03+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-31"
+    },
+    "http://arxiv.org/abs/2612.46069v1": {
+      "url": "http://arxiv.org/abs/2612.46069v1",
+      "title": "V2W: Vision-Guided Precision Dexterous Manipulation via Weight-Space Programming",
+      "published": "2026-12-29T06:58:53+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-31"
+    },
+    "http://arxiv.org/abs/2612.46056v1": {
+      "url": "http://arxiv.org/abs/2612.46056v1",
+      "title": "Can Embodied Agents Proactively Take Socially Appropriate Actions?",
+      "published": "2026-12-29T06:51:02+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-31"
+    },
+    "http://arxiv.org/abs/2612.46049v1": {
+      "url": "http://arxiv.org/abs/2612.46049v1",
+      "title": "HomeHazard3D: Benchmarking Robot Safety and Reliabilityin Reconstructed 3D Household Scenes",
+      "published": "2026-12-29T06:46:04+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-31"
+    },
+    "http://arxiv.org/abs/2612.46047v1": {
+      "url": "http://arxiv.org/abs/2612.46047v1",
+      "title": "TCR-ARM: Tactile Context Representation and Action Refinement for Contact-Rich Robotic Manipulation",
+      "published": "2026-12-29T06:45:52+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-31"
+    },
+    "http://arxiv.org/abs/2612.46019v1": {
+      "url": "http://arxiv.org/abs/2612.46019v1",
+      "title": "Idle-Frame Removal Can Erase Gripper Events: A Data-Export Pitfall in Vision-Language-Action Fine-Tuning",
+      "published": "2026-12-29T06:19:48+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-31"
+    },
+    "http://arxiv.org/abs/2612.46016v1": {
+      "url": "http://arxiv.org/abs/2612.46016v1",
+      "title": "Patch2Fly: Aligning Visual Tokens with Action Space for Aerial Vision-Language Navigation",
+      "published": "2026-12-29T06:17:52+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-31"
+    },
+    "http://arxiv.org/abs/2612.45982v1": {
+      "url": "http://arxiv.org/abs/2612.45982v1",
+      "title": "One Action Protocol for All Robots",
+      "published": "2026-12-29T05:50:23+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-31"
+    },
+    "http://arxiv.org/abs/2612.45925v1": {
+      "url": "http://arxiv.org/abs/2612.45925v1",
+      "title": "Visually Similar, Materially Different: A Dataset for Robot Material Discrimination and Manipulation",
+      "published": "2026-12-29T04:39:50+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-31"
+    },
+    "http://arxiv.org/abs/2612.45878v1": {
+      "url": "http://arxiv.org/abs/2612.45878v1",
+      "title": "SchemaRUA: Bootstrapping and Re-Bootstrapping Motor Skills for Robot-Use Agents",
+      "published": "2026-12-29T03:53:30+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-31"
+    },
+    "http://arxiv.org/abs/2612.45862v1": {
+      "url": "http://arxiv.org/abs/2612.45862v1",
+      "title": "Where and When to Steer: Training-Free Dual-Space Guidance for Vision-Language-Action Policies",
+      "published": "2026-12-29T03:35:15+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-31"
+    },
+    "http://arxiv.org/abs/2612.45830v1": {
+      "url": "http://arxiv.org/abs/2612.45830v1",
+      "title": "LongcheerVLA-1: Gaze-Regularized Cross-Tower Conditioning for Vision-Language-Action Pretraining",
+      "published": "2026-12-29T03:02:20+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-31"
+    },
+    "http://arxiv.org/abs/2612.45578v1": {
+      "url": "http://arxiv.org/abs/2612.45578v1",
+      "title": "MapNavBench: Diagnosing Navigation with Vision-Language Models under Map-to-World Gaps",
+      "published": "2026-12-28T21:28:45+00:00",
+      "evidence": "paper_metadata",
+      "source": "arXiv Robotics Agents",
+      "first_seen": "2026-12-31"
     }
   },
   "initialized": true,
   "baseline_day": "2026-11-18",
-  "last_run": "2026-12-30T04:46:14.217498+08:00"
+  "last_run": "2026-12-31T04:13:04.881100+08:00"
 }
