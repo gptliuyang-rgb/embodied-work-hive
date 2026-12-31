@@ -1,4 +1,4 @@
-# 具身智能技术雷达 · 2026-12-31
+# 具身智能技术雷达 · 2027-01-01
 
 时区：Asia/Shanghai。以下为公开来源线索，所有技术结论均需阅读原文确认。
 
@@ -10,77 +10,77 @@
 
 ## 来源线索
 
-### 1. Revealing Structure in Movement Variability: A Multi-Domain Analysis of Human Upper-Limb 3D Transport Trajectories
+### 1. Do We Need Agents at Test Time? Rethinking Agentic Vision-and-Language Navigation
 
-来源：arXiv Robotics Agents · 发表时间：2026-12-29T18:54:39+00:00
+来源：arXiv Robotics Agents · 发表时间：2026-12-30T18:55:11+00:00
 
-[查看原始来源](<http://arxiv.org/abs/2612.47174v1>) · 证据类型：paper_metadata
+[查看原始来源](<http://arxiv.org/abs/2612.49133v1>) · 证据类型：paper_metadata
 
-### 2. WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations
+### 2. GraphSim: A Library for GNN-based Rigid-Body Physics Prediction
 
-来源：arXiv Robotics Agents · 发表时间：2026-12-29T18:51:40+00:00
+来源：arXiv Robotics Agents · 发表时间：2026-12-30T18:51:43+00:00
 
-[查看原始来源](<http://arxiv.org/abs/2612.47164v1>) · 证据类型：paper_metadata
+[查看原始来源](<http://arxiv.org/abs/2612.49119v1>) · 证据类型：paper_metadata
 
-### 3. RoboX: Scaffolding End-to-End Training for Robot Manipulation Agents
+### 3. Who Decides the Next Move? Phase-Aware Decision Allocation for Efficient Robot-Use Agents
 
-来源：arXiv Robotics Agents · 发表时间：2026-12-29T16:38:38+00:00
+来源：arXiv Robotics Agents · 发表时间：2026-12-30T17:05:28+00:00
 
-[查看原始来源](<http://arxiv.org/abs/2612.46910v1>) · 证据类型：paper_metadata
+[查看原始来源](<http://arxiv.org/abs/2612.48877v1>) · 证据类型：paper_metadata
 
-### 4. When and How to Apply Visual Instructions for Vision-Language-Action Models
+### 4. More is different: Asymmetric kinematics unlocks scaling law of agile multi-legged locomotion
 
-来源：arXiv Robotics Agents · 发表时间：2026-12-29T16:29:02+00:00
+来源：arXiv Robotics Agents · 发表时间：2026-12-30T16:49:24+00:00
 
-[查看原始来源](<http://arxiv.org/abs/2612.46896v1>) · 证据类型：paper_metadata
+[查看原始来源](<http://arxiv.org/abs/2612.48841v1>) · 证据类型：paper_metadata
 
-### 5. Aligned by Default, Divergent on Request:Human LLM Judgments of Social Touch for Embodied AI
+### 5. VisionCoder: Reinforcing Physical Understanding by Reconstructing the World as Executable Code
 
-来源：arXiv Robotics Agents · 发表时间：2026-12-29T16:15:34+00:00
+来源：arXiv Robotics Agents · 发表时间：2026-12-30T16:04:31+00:00
 
-[查看原始来源](<http://arxiv.org/abs/2612.46877v1>) · 证据类型：paper_metadata
+[查看原始来源](<http://arxiv.org/abs/2612.48731v1>) · 证据类型：paper_metadata
 
-### 6. DuoRUA: Full-Duplex Human-Robot Interaction While Acting
+### 6. ICLDuo: Dual-System Robotic In-Context Learning via Human-to-Robot Video Translation
 
-来源：arXiv Robotics Agents · 发表时间：2026-12-29T15:32:43+00:00
+来源：arXiv Robotics Agents · 发表时间：2026-12-30T15:34:52+00:00
 
-[查看原始来源](<http://arxiv.org/abs/2612.46803v1>) · 证据类型：paper_metadata
+[查看原始来源](<http://arxiv.org/abs/2612.48670v1>) · 证据类型：paper_metadata
 
-### 7. Keep What You Know, Fix As You Go: Evolving Vision-Language-Action Models Beyond Demonstrations
+### 7. Applications and Extensions of Heuristic Learning: Joint Optimization and Incremental Module Replacement in Robotics and Computer Vision
 
-来源：arXiv Robotics Agents · 发表时间：2026-12-29T15:13:22+00:00
+来源：arXiv Robotics Agents · 发表时间：2026-12-30T15:31:49+00:00
 
-[查看原始来源](<http://arxiv.org/abs/2612.46774v1>) · 证据类型：paper_metadata
+[查看原始来源](<http://arxiv.org/abs/2612.48653v1>) · 证据类型：paper_metadata
 
-### 8. DriveSys$^2$: How General-Purpose Agents Share Control with Driving Models
+### 8. RoboDB: Retrieval-Augmented Robot In-Context Learning from Internet Demonstrations
 
-来源：arXiv Robotics Agents · 发表时间：2026-12-29T14:20:03+00:00
+来源：arXiv Robotics Agents · 发表时间：2026-12-30T14:57:04+00:00
 
-[查看原始来源](<http://arxiv.org/abs/2612.46665v1>) · 证据类型：paper_metadata
+[查看原始来源](<http://arxiv.org/abs/2612.48582v1>) · 证据类型：paper_metadata
 
-### 9. RegICL: In-Context Robot Learning with Region-Level Retrieval
+### 9. When the Robot's Eye is Captured: Diagnosing and Suppressing Object-Anchored Visual Shortcuts in Deployed Robot Foundation Models
 
-来源：arXiv Robotics Agents · 发表时间：2026-12-29T13:22:13+00:00
+来源：arXiv Robotics Agents · 发表时间：2026-12-30T13:36:17+00:00
 
-[查看原始来源](<http://arxiv.org/abs/2612.46574v1>) · 证据类型：paper_metadata
+[查看原始来源](<http://arxiv.org/abs/2612.48454v1>) · 证据类型：paper_metadata
 
-### 10. DuoFrame: Steering Vision-Language-Action Models Towards Robust Spatial Grounding
+### 10. Interject: Measuring the Value of Interrupting a Robot Policy
 
-来源：arXiv Robotics Agents · 发表时间：2026-12-29T12:49:16+00:00
+来源：arXiv Robotics Agents · 发表时间：2026-12-30T12:10:11+00:00
 
-[查看原始来源](<http://arxiv.org/abs/2612.46521v1>) · 证据类型：paper_metadata
+[查看原始来源](<http://arxiv.org/abs/2612.48327v1>) · 证据类型：paper_metadata
 
-### 11. Robota-PD: Compressing Reasoning and Accelerating Training in Robot-Use Agents via Privileged Distillation
+### 11. AVeG: Agentic Generation of Verifiable and Task-Aware Simulation Environments for Embodied AI
 
-来源：arXiv Robotics Agents · 发表时间：2026-12-29T09:52:21+00:00
+来源：arXiv Robotics Agents · 发表时间：2026-12-30T12:00:15+00:00
 
-[查看原始来源](<http://arxiv.org/abs/2612.46308v1>) · 证据类型：paper_metadata
+[查看原始来源](<http://arxiv.org/abs/2612.48312v1>) · 证据类型：paper_metadata
 
-### 12. Instant-RUA: Less Reasoning through Skill and Program Reuse
+### 12. CR-VLA: Compression-Robust Vision-Language-Action Models for Remote Deployment
 
-来源：arXiv Robotics Agents · 发表时间：2026-12-29T09:29:57+00:00
+来源：arXiv Robotics Agents · 发表时间：2026-12-30T11:25:45+00:00
 
-[查看原始来源](<http://arxiv.org/abs/2612.46283v1>) · 证据类型：paper_metadata
+[查看原始来源](<http://arxiv.org/abs/2612.48262v1>) · 证据类型：paper_metadata
 
 ## 来源健康状态
 
